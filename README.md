@@ -11,7 +11,7 @@
   <a href="PROGRESS.csv"><b>Icon list</b></a>
 </p>
 
-Luar Icons is the icon set for the Luar IDE. It covers files, editing, running and debugging, interface controls, devices, people, weather, shopping, transport and more. There are 1,326 drawings under 1,993 names, each in seven sets.
+Luar Icons is the icon set for the Luar IDE. It covers files, editing, running and debugging, interface controls, devices, people, weather, shopping, transport and more. There are 1,325 drawings under 1,992 names, each in seven sets.
 
 ## Styles
 
@@ -57,12 +57,27 @@ tar xzf bootstrap-icons-1.13.2.tgz
 python3 build/build.py package/icons .
 python3 build/preview.py .
 python3 build/page_images.py .
+python3 build/pack.py 1.0.0      # the pack for Luar, with a new number each time
 ```
 
 </details>
 
-## Credits
+## Use them, and give credit
 
-- Every set except `colour` uses shapes from Bootstrap Icons 1.13.2, under the [MIT licence](LICENSE-bootstrap-icons.txt). Keep that file with the icons when you share them.
+You may use, change and share these icons, also in programs that you sell. In return, **name them and link to this page** where people can find it, such as an About window, a readme or your website:
+
+> Icons: Luar Icons by Reforged Studios Limited, https://github.com/DwayneAkeemReid/luar-icons, CC BY 4.0
+
+If you changed an icon, say so. In [Luar](https://github.com/DwayneAkeemReid/luar-ide), the icon maker writes this into `CREDITS.txt` of your project.
+
+| What | Licence |
+|---|---|
+| The sets `colour`, `glossy`, `tinted-light`, `tinted-dark` and `black-white` | [Creative Commons Attribution 4.0](LICENSE), copyright © 2026 Dwayne Akeem Reid, Reforged Studios Limited |
+| The sets `black` and `white`, and the shapes of Bootstrap Icons 1.13.2 inside the others | [MIT licence of Bootstrap Icons](LICENSE-bootstrap-icons.txt). Keep that file with the icons when you share them |
+
 - The `colour` icons are new drawings, apart from a few complex shapes that recolour Bootstrap outlines: the detailed globes, hands, ear, lungs, fingerprint, telephone, piggy bank, plugin, recycle, hypnotize, hurricane, tropical storm, club, diamond, spade and adjustable wrench.
 - The colouring was inspired by Blueberry Basic by Icojam, which is listed as public domain.
+- Company logos are left out. The licence gives no right to anybody's trademarks, the name Luar among them.
+- Found a sign that should not be here? Write to reforgedstudiosjm(at)gmail.com, and it will be looked at.
+
+Copyright © 2026 **Dwayne Akeem Reid**, **Reforged Studios Limited**, Kingston, Jamaica.
