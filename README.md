@@ -8,10 +8,10 @@
 <p align="center">
   <a href="../../releases/latest"><b>Download</b></a> ·
   <a href="docs/preview.png"><b>See every icon</b></a> ·
-  <a href="PROGRESS.csv"><b>Progress</b></a>
+  <a href="PROGRESS.csv"><b>Icon list</b></a>
 </p>
 
-Luar Icons is the icon set for the Luar IDE. It covers files, editing, running and debugging, form controls, text and navigation. There are 691 drawings so far, each in seven sets.
+Luar Icons is the icon set for the Luar IDE. It covers files, editing, running and debugging, interface controls, devices, people, weather, shopping, transport and more. There are 1,326 drawings under 1,993 names, each in seven sets.
 
 ## Styles
 
@@ -37,9 +37,11 @@ The [latest release](../../releases/latest) has one zip with every format. This 
 
 File names match [Bootstrap Icons](https://icons.getbootstrap.com). Where Bootstrap has an outline and a filled version, such as `folder` and `folder-fill`, the shaded sets use one picture for both.
 
-## Progress
+## Finding an icon
 
-691 of 1,326 drawings are done. [PROGRESS.csv](PROGRESS.csv) lists every planned icon. Company logos are left out.
+- [docs/preview.png](docs/preview.png) shows every icon with its name, sorted by category.
+- `preview.html` is a searchable page with all seven sets. Download the files and open it in a browser. It works offline.
+- [PROGRESS.csv](PROGRESS.csv) lists every name and category. Company logos are left out.
 
 <details>
 <summary><b>Rebuild the icons</b></summary>
@@ -62,5 +64,5 @@ python3 build/page_images.py .
 ## Credits
 
 - Every set except `colour` uses shapes from Bootstrap Icons 1.13.2, under the [MIT licence](LICENSE-bootstrap-icons.txt). Keep that file with the icons when you share them.
-- The `colour` icons are new drawings.
+- The `colour` icons are new drawings, apart from a few complex shapes that recolour Bootstrap outlines: the detailed globes, hands, ear, lungs, fingerprint, telephone, piggy bank, plugin, recycle, hypnotize, hurricane, tropical storm, club, diamond, spade and adjustable wrench.
 - The colouring was inspired by Blueberry Basic by Icojam, which is listed as public domain.

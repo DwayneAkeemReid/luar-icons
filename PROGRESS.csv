@@ -41,12 +41,12 @@ icon,category,status
 9-square,Shapes,done
 9-square-fill,Shapes,done
 activity,Data,done
-airplane,Transportation,to do
-airplane-engines,Transportation,to do
-airplane-engines-fill,Transportation,to do
-airplane-fill,Transportation,to do
-alarm,Devices,to do
-alarm-fill,Devices,to do
+airplane,Transportation,done
+airplane-engines,Transportation,done
+airplane-engines-fill,Transportation,done
+airplane-fill,Transportation,done
+alarm,Devices,done
+alarm-fill,Devices,done
 align-bottom,Graphics,done
 align-center,Graphics,done
 align-end,Graphics,done
@@ -134,101 +134,101 @@ arrows-vertical,Arrows,done
 aspect-ratio,Media,done
 aspect-ratio-fill,Media,done
 asterisk,Typography,done
-at,Communications,to do
-award,Real world,to do
-award-fill,Real world,to do
+at,Communications,done
+award,Real world,done
+award-fill,Real world,done
 back,Graphics,done
-backpack,Travel,to do
-backpack-fill,Travel,to do
-backpack2,Travel,to do
-backpack2-fill,Travel,to do
-backpack3,Travel,to do
-backpack3-fill,Travel,to do
-backpack4,Travel,to do
-backpack4-fill,Travel,to do
+backpack,Travel,done
+backpack-fill,Travel,done
+backpack2,Travel,done
+backpack2-fill,Travel,done
+backpack3,Travel,done
+backpack3-fill,Travel,done
+backpack4,Travel,done
+backpack4-fill,Travel,done
 backspace,UI & Keyboard,done
 backspace-fill,UI & Keyboard,done
 backspace-reverse,UI & Keyboard,done
 backspace-reverse-fill,UI & Keyboard,done
-badge-3d,Badges,to do
-badge-3d-fill,Badges,to do
-badge-4k,Badges,to do
-badge-4k-fill,Badges,to do
-badge-8k,Badges,to do
-badge-8k-fill,Badges,to do
-badge-ad,Badges,to do
-badge-ad-fill,Badges,to do
-badge-ar,Badges,to do
-badge-ar-fill,Badges,to do
-badge-cc,Badges,to do
-badge-cc-fill,Badges,to do
-badge-hd,Badges,to do
-badge-hd-fill,Badges,to do
-badge-sd,Badges,to do
-badge-sd-fill,Badges,to do
-badge-tm,Badges,to do
-badge-tm-fill,Badges,to do
-badge-vo,Badges,to do
-badge-vo-fill,Badges,to do
-badge-vr,Badges,to do
-badge-vr-fill,Badges,to do
-badge-wc,Badges,to do
-badge-wc-fill,Badges,to do
-bag,Commerce,to do
-bag-check,Commerce,to do
-bag-check-fill,Commerce,to do
-bag-dash,Commerce,to do
-bag-dash-fill,Commerce,to do
-bag-fill,Commerce,to do
-bag-heart,Commerce,to do
-bag-heart-fill,Commerce,to do
-bag-plus,Commerce,to do
-bag-plus-fill,Commerce,to do
-bag-x,Commerce,to do
-bag-x-fill,Commerce,to do
-balloon,Real world,to do
-balloon-fill,Real world,to do
-balloon-heart,Real world,to do
-balloon-heart-fill,Real world,to do
-ban,Real world,to do
-ban-fill,Real world,to do
-bandaid,Real world,to do
-bandaid-fill,Real world,to do
-bank,Commerce,to do
-bank2,Commerce,to do
+badge-3d,Badges,done
+badge-3d-fill,Badges,done
+badge-4k,Badges,done
+badge-4k-fill,Badges,done
+badge-8k,Badges,done
+badge-8k-fill,Badges,done
+badge-ad,Badges,done
+badge-ad-fill,Badges,done
+badge-ar,Badges,done
+badge-ar-fill,Badges,done
+badge-cc,Badges,done
+badge-cc-fill,Badges,done
+badge-hd,Badges,done
+badge-hd-fill,Badges,done
+badge-sd,Badges,done
+badge-sd-fill,Badges,done
+badge-tm,Badges,done
+badge-tm-fill,Badges,done
+badge-vo,Badges,done
+badge-vo-fill,Badges,done
+badge-vr,Badges,done
+badge-vr-fill,Badges,done
+badge-wc,Badges,done
+badge-wc-fill,Badges,done
+bag,Commerce,done
+bag-check,Commerce,done
+bag-check-fill,Commerce,done
+bag-dash,Commerce,done
+bag-dash-fill,Commerce,done
+bag-fill,Commerce,done
+bag-heart,Commerce,done
+bag-heart-fill,Commerce,done
+bag-plus,Commerce,done
+bag-plus-fill,Commerce,done
+bag-x,Commerce,done
+bag-x-fill,Commerce,done
+balloon,Real world,done
+balloon-fill,Real world,done
+balloon-heart,Real world,done
+balloon-heart-fill,Real world,done
+ban,Real world,done
+ban-fill,Real world,done
+bandaid,Real world,done
+bandaid-fill,Real world,done
+bank,Commerce,done
+bank2,Commerce,done
 bar-chart,Data,done
 bar-chart-fill,Data,done
 bar-chart-line,Data,done
 bar-chart-line-fill,Data,done
 bar-chart-steps,Data,done
-basket,Commerce,to do
-basket-fill,Commerce,to do
-basket2,Commerce,to do
-basket2-fill,Commerce,to do
-basket3,Commerce,to do
-basket3-fill,Commerce,to do
-battery,Devices,to do
-battery-charging,Devices,to do
-battery-full,Devices,to do
-battery-half,Devices,to do
-battery-low,Devices,to do
-beaker,Real world,to do
-beaker-fill,Real world,to do
-bell,Communications,to do
-bell-fill,Communications,to do
-bell-slash,Communications,to do
-bell-slash-fill,Communications,to do
+basket,Commerce,done
+basket-fill,Commerce,done
+basket2,Commerce,done
+basket2-fill,Commerce,done
+basket3,Commerce,done
+basket3-fill,Commerce,done
+battery,Devices,done
+battery-charging,Devices,done
+battery-full,Devices,done
+battery-half,Devices,done
+battery-low,Devices,done
+beaker,Real world,done
+beaker-fill,Real world,done
+bell,Communications,done
+bell-fill,Communications,done
+bell-slash,Communications,done
+bell-slash-fill,Communications,done
 bezier,Graphics,done
 bezier2,Graphics,done
-bicycle,Real world,to do
-binoculars,Real world,to do
-binoculars-fill,Real world,to do
+bicycle,Real world,done
+binoculars,Real world,done
+binoculars-fill,Real world,done
 blockquote-left,Typography,done
 blockquote-right,Typography,done
 body-text,Typography,done
 book,Real world,done
 book-fill,Real world,done
-book-half,Real world,to do
+book-half,Real world,done
 bookmark,Files & Folders,done
 bookmark-check,Files & Folders,done
 bookmark-check-fill,Files & Folders,done
@@ -245,9 +245,9 @@ bookmark-x,Files & Folders,done
 bookmark-x-fill,Files & Folders,done
 bookmarks,Files & Folders,done
 bookmarks-fill,Files & Folders,done
-bookshelf,Real world,to do
-boombox,Real world,to do
-boombox-fill,Real world,to do
+bookshelf,Real world,done
+boombox,Real world,done
+boombox-fill,Real world,done
 border,UI & Keyboard,done
 border-all,UI & Keyboard,done
 border-bottom,UI & Keyboard,done
@@ -262,7 +262,7 @@ border-top,UI & Keyboard,done
 border-width,Typography,done
 bounding-box,Graphics,done
 bounding-box-circles,Graphics,done
-box,Real world,to do
+box,Real world,done
 box-arrow-down,Arrows,done
 box-arrow-down-left,Arrows,done
 box-arrow-down-right,Arrows,done
@@ -279,19 +279,19 @@ box-arrow-right,Arrows,done
 box-arrow-up,Arrows,done
 box-arrow-up-left,Arrows,done
 box-arrow-up-right,Arrows,done
-box-fill,Real world,to do
+box-fill,Real world,done
 box-seam,Real world,done
 box-seam-fill,Real world,done
-box2,Real world,to do
-box2-fill,Real world,to do
-box2-heart,Real world,to do
-box2-heart-fill,Real world,to do
-boxes,Real world,to do
+box2,Real world,done
+box2-fill,Real world,done
+box2-heart,Real world,done
+box2-heart-fill,Real world,done
+boxes,Real world,done
 braces,Typography,done
 braces-asterisk,Typography,done
-bricks,Real world,to do
-briefcase,Real world,to do
-briefcase-fill,Real world,to do
+bricks,Real world,done
+briefcase,Real world,done
+briefcase-fill,Real world,done
 brightness-alt-high,UI & Keyboard,done
 brightness-alt-high-fill,UI & Keyboard,done
 brightness-alt-low,UI & Keyboard,done
@@ -301,126 +301,126 @@ brightness-high-fill,UI & Keyboard,done
 brightness-low,UI & Keyboard,done
 brightness-low-fill,UI & Keyboard,done
 brilliance,Graphics,done
-broadcast,Communications,to do
-broadcast-pin,Communications,to do
-brush,Tools,to do
-brush-fill,Tools,to do
-bucket,Tools,to do
-bucket-fill,Tools,to do
+broadcast,Communications,done
+broadcast-pin,Communications,done
+brush,Tools,done
+brush-fill,Tools,done
+bucket,Tools,done
+bucket-fill,Tools,done
 bug,Real world,done
 bug-fill,Real world,done
-building,Buildings,to do
-building-add,Buildings,to do
-building-check,Buildings,to do
-building-dash,Buildings,to do
-building-down,Buildings,to do
-building-exclamation,Buildings,to do
-building-fill,Buildings,to do
-building-fill-add,Buildings,to do
-building-fill-check,Buildings,to do
-building-fill-dash,Buildings,to do
-building-fill-down,Buildings,to do
-building-fill-exclamation,Buildings,to do
-building-fill-gear,Buildings,to do
-building-fill-lock,Buildings,to do
-building-fill-slash,Buildings,to do
-building-fill-up,Buildings,to do
-building-fill-x,Buildings,to do
-building-gear,Buildings,to do
-building-lock,Buildings,to do
-building-slash,Buildings,to do
-building-up,Buildings,to do
-building-x,Buildings,to do
-buildings,Buildings,to do
-buildings-fill,Buildings,to do
-bullseye,Geo,to do
-bus-front,Transportation,to do
-bus-front-fill,Transportation,to do
+building,Buildings,done
+building-add,Buildings,done
+building-check,Buildings,done
+building-dash,Buildings,done
+building-down,Buildings,done
+building-exclamation,Buildings,done
+building-fill,Buildings,done
+building-fill-add,Buildings,done
+building-fill-check,Buildings,done
+building-fill-dash,Buildings,done
+building-fill-down,Buildings,done
+building-fill-exclamation,Buildings,done
+building-fill-gear,Buildings,done
+building-fill-lock,Buildings,done
+building-fill-slash,Buildings,done
+building-fill-up,Buildings,done
+building-fill-x,Buildings,done
+building-gear,Buildings,done
+building-lock,Buildings,done
+building-slash,Buildings,done
+building-up,Buildings,done
+building-x,Buildings,done
+buildings,Buildings,done
+buildings-fill,Buildings,done
+bullseye,Geo,done
+bus-front,Transportation,done
+bus-front-fill,Transportation,done
 c-circle,Shapes,done
 c-circle-fill,Shapes,done
 c-square,Shapes,done
 c-square-fill,Shapes,done
-cake,Real world,to do
-cake-fill,Real world,to do
-cake2,Real world,to do
-cake2-fill,Real world,to do
-calculator,Devices,to do
-calculator-fill,Devices,to do
-calendar,Date & Time,to do
-calendar-check,Date & Time,to do
-calendar-check-fill,Date & Time,to do
-calendar-date,Date & Time,to do
-calendar-date-fill,Date & Time,to do
-calendar-day,Date & Time,to do
-calendar-day-fill,Date & Time,to do
-calendar-event,Date & Time,to do
-calendar-event-fill,Date & Time,to do
-calendar-fill,Date & Time,to do
-calendar-heart,Date & Time,to do
-calendar-heart-fill,Date & Time,to do
-calendar-minus,Date & Time,to do
-calendar-minus-fill,Date & Time,to do
-calendar-month,Date & Time,to do
-calendar-month-fill,Date & Time,to do
-calendar-plus,Date & Time,to do
-calendar-plus-fill,Date & Time,to do
-calendar-range,Date & Time,to do
-calendar-range-fill,Date & Time,to do
-calendar-week,Date & Time,to do
-calendar-week-fill,Date & Time,to do
-calendar-x,Date & Time,to do
-calendar-x-fill,Date & Time,to do
-calendar2,Date & Time,to do
-calendar2-check,Date & Time,to do
-calendar2-check-fill,Date & Time,to do
-calendar2-date,Date & Time,to do
-calendar2-date-fill,Date & Time,to do
-calendar2-day,Date & Time,to do
-calendar2-day-fill,Date & Time,to do
-calendar2-event,Date & Time,to do
-calendar2-event-fill,Date & Time,to do
-calendar2-fill,Date & Time,to do
-calendar2-heart,Date & Time,to do
-calendar2-heart-fill,Date & Time,to do
-calendar2-minus,Date & Time,to do
-calendar2-minus-fill,Date & Time,to do
-calendar2-month,Date & Time,to do
-calendar2-month-fill,Date & Time,to do
-calendar2-plus,Date & Time,to do
-calendar2-plus-fill,Date & Time,to do
-calendar2-range,Date & Time,to do
-calendar2-range-fill,Date & Time,to do
-calendar2-week,Date & Time,to do
-calendar2-week-fill,Date & Time,to do
-calendar2-x,Date & Time,to do
-calendar2-x-fill,Date & Time,to do
+cake,Real world,done
+cake-fill,Real world,done
+cake2,Real world,done
+cake2-fill,Real world,done
+calculator,Devices,done
+calculator-fill,Devices,done
+calendar,Date & Time,done
+calendar-check,Date & Time,done
+calendar-check-fill,Date & Time,done
+calendar-date,Date & Time,done
+calendar-date-fill,Date & Time,done
+calendar-day,Date & Time,done
+calendar-day-fill,Date & Time,done
+calendar-event,Date & Time,done
+calendar-event-fill,Date & Time,done
+calendar-fill,Date & Time,done
+calendar-heart,Date & Time,done
+calendar-heart-fill,Date & Time,done
+calendar-minus,Date & Time,done
+calendar-minus-fill,Date & Time,done
+calendar-month,Date & Time,done
+calendar-month-fill,Date & Time,done
+calendar-plus,Date & Time,done
+calendar-plus-fill,Date & Time,done
+calendar-range,Date & Time,done
+calendar-range-fill,Date & Time,done
+calendar-week,Date & Time,done
+calendar-week-fill,Date & Time,done
+calendar-x,Date & Time,done
+calendar-x-fill,Date & Time,done
+calendar2,Date & Time,done
+calendar2-check,Date & Time,done
+calendar2-check-fill,Date & Time,done
+calendar2-date,Date & Time,done
+calendar2-date-fill,Date & Time,done
+calendar2-day,Date & Time,done
+calendar2-day-fill,Date & Time,done
+calendar2-event,Date & Time,done
+calendar2-event-fill,Date & Time,done
+calendar2-fill,Date & Time,done
+calendar2-heart,Date & Time,done
+calendar2-heart-fill,Date & Time,done
+calendar2-minus,Date & Time,done
+calendar2-minus-fill,Date & Time,done
+calendar2-month,Date & Time,done
+calendar2-month-fill,Date & Time,done
+calendar2-plus,Date & Time,done
+calendar2-plus-fill,Date & Time,done
+calendar2-range,Date & Time,done
+calendar2-range-fill,Date & Time,done
+calendar2-week,Date & Time,done
+calendar2-week-fill,Date & Time,done
+calendar2-x,Date & Time,done
+calendar2-x-fill,Date & Time,done
 calendar3,Date & Time,done
-calendar3-event,Date & Time,to do
-calendar3-event-fill,Date & Time,to do
+calendar3-event,Date & Time,done
+calendar3-event-fill,Date & Time,done
 calendar3-fill,Date & Time,done
-calendar3-range,Date & Time,to do
-calendar3-range-fill,Date & Time,to do
-calendar3-week,Date & Time,to do
-calendar3-week-fill,Date & Time,to do
-calendar4,Date & Time,to do
-calendar4-event,Date & Time,to do
-calendar4-range,Date & Time,to do
-calendar4-week,Date & Time,to do
-camera,Devices,to do
-camera-fill,Devices,to do
-camera-reels,Devices,to do
-camera-reels-fill,Devices,to do
-camera-video,Devices,to do
-camera-video-fill,Devices,to do
-camera-video-off,Devices,to do
-camera-video-off-fill,Devices,to do
-camera2,Devices,to do
+calendar3-range,Date & Time,done
+calendar3-range-fill,Date & Time,done
+calendar3-week,Date & Time,done
+calendar3-week-fill,Date & Time,done
+calendar4,Date & Time,done
+calendar4-event,Date & Time,done
+calendar4-range,Date & Time,done
+calendar4-week,Date & Time,done
+camera,Devices,done
+camera-fill,Devices,done
+camera-reels,Devices,done
+camera-reels-fill,Devices,done
+camera-video,Devices,done
+camera-video-fill,Devices,done
+camera-video-off,Devices,done
+camera-video-off-fill,Devices,done
+camera2,Devices,done
 capslock,UI & Keyboard,done
 capslock-fill,UI & Keyboard,done
-capsule,Medical,to do
-capsule-pill,Medical,to do
-car-front,Transportation,to do
-car-front-fill,Transportation,to do
+capsule,Medical,done
+capsule-pill,Medical,done
+car-front,Transportation,done
+car-front-fill,Transportation,done
 card-checklist,Files & Folders,done
 card-heading,Files & Folders,done
 card-image,Files & Folders,done
@@ -442,22 +442,22 @@ caret-up,Arrows,done
 caret-up-fill,Arrows,done
 caret-up-square,Arrows,done
 caret-up-square-fill,Arrows,done
-cart,Commerce,to do
-cart-check,Commerce,to do
-cart-check-fill,Commerce,to do
-cart-dash,Commerce,to do
-cart-dash-fill,Commerce,to do
-cart-fill,Commerce,to do
-cart-plus,Commerce,to do
-cart-plus-fill,Commerce,to do
-cart-x,Commerce,to do
-cart-x-fill,Commerce,to do
-cart2,Commerce,to do
-cart3,Commerce,to do
-cart4,Commerce,to do
-cash,Commerce,to do
-cash-coin,Commerce,to do
-cash-stack,Commerce,to do
+cart,Commerce,done
+cart-check,Commerce,done
+cart-check-fill,Commerce,done
+cart-dash,Commerce,done
+cart-dash-fill,Commerce,done
+cart-fill,Commerce,done
+cart-plus,Commerce,done
+cart-plus-fill,Commerce,done
+cart-x,Commerce,done
+cart-x-fill,Commerce,done
+cart2,Commerce,done
+cart3,Commerce,done
+cart4,Commerce,done
+cash,Commerce,done
+cash-coin,Commerce,done
+cash-stack,Commerce,done
 cassette,Media,done
 cassette-fill,Media,done
 cast,Media,done
@@ -465,46 +465,46 @@ cc-circle,Shapes,done
 cc-circle-fill,Shapes,done
 cc-square,Shapes,done
 cc-square-fill,Shapes,done
-chat,Communications,to do
-chat-dots,Communications,to do
-chat-dots-fill,Communications,to do
-chat-fill,Communications,to do
-chat-heart,Communications,to do
-chat-heart-fill,Communications,to do
-chat-left,Communications,to do
-chat-left-dots,Communications,to do
-chat-left-dots-fill,Communications,to do
-chat-left-fill,Communications,to do
-chat-left-heart,Communications,to do
-chat-left-heart-fill,Communications,to do
-chat-left-quote,Communications,to do
-chat-left-quote-fill,Communications,to do
-chat-left-text,Communications,to do
-chat-left-text-fill,Communications,to do
-chat-quote,Communications,to do
-chat-quote-fill,Communications,to do
-chat-right,Communications,to do
-chat-right-dots,Communications,to do
-chat-right-dots-fill,Communications,to do
-chat-right-fill,Communications,to do
-chat-right-heart,Communications,to do
-chat-right-heart-fill,Communications,to do
-chat-right-quote,Communications,to do
-chat-right-quote-fill,Communications,to do
-chat-right-text,Communications,to do
-chat-right-text-fill,Communications,to do
-chat-square,Communications,to do
-chat-square-dots,Communications,to do
-chat-square-dots-fill,Communications,to do
-chat-square-fill,Communications,to do
-chat-square-heart,Communications,to do
-chat-square-heart-fill,Communications,to do
-chat-square-quote,Communications,to do
-chat-square-quote-fill,Communications,to do
-chat-square-text,Communications,to do
-chat-square-text-fill,Communications,to do
-chat-text,Communications,to do
-chat-text-fill,Communications,to do
+chat,Communications,done
+chat-dots,Communications,done
+chat-dots-fill,Communications,done
+chat-fill,Communications,done
+chat-heart,Communications,done
+chat-heart-fill,Communications,done
+chat-left,Communications,done
+chat-left-dots,Communications,done
+chat-left-dots-fill,Communications,done
+chat-left-fill,Communications,done
+chat-left-heart,Communications,done
+chat-left-heart-fill,Communications,done
+chat-left-quote,Communications,done
+chat-left-quote-fill,Communications,done
+chat-left-text,Communications,done
+chat-left-text-fill,Communications,done
+chat-quote,Communications,done
+chat-quote-fill,Communications,done
+chat-right,Communications,done
+chat-right-dots,Communications,done
+chat-right-dots-fill,Communications,done
+chat-right-fill,Communications,done
+chat-right-heart,Communications,done
+chat-right-heart-fill,Communications,done
+chat-right-quote,Communications,done
+chat-right-quote-fill,Communications,done
+chat-right-text,Communications,done
+chat-right-text-fill,Communications,done
+chat-square,Communications,done
+chat-square-dots,Communications,done
+chat-square-dots-fill,Communications,done
+chat-square-fill,Communications,done
+chat-square-heart,Communications,done
+chat-square-heart-fill,Communications,done
+chat-square-quote,Communications,done
+chat-square-quote-fill,Communications,done
+chat-square-text,Communications,done
+chat-square-text-fill,Communications,done
+chat-text,Communications,done
+chat-text-fill,Communications,done
 check,Alerts & Status,done
 check-all,UI & Keyboard,done
 check-circle,Alerts & Status,done
@@ -541,93 +541,93 @@ circle-fill,Shapes,done
 circle-half,Shapes,done
 circle-square,Graphics,done
 clipboard,Real world,done
-clipboard-check,Real world,to do
-clipboard-check-fill,Real world,to do
-clipboard-data,Real world,to do
-clipboard-data-fill,Real world,to do
+clipboard-check,Real world,done
+clipboard-check-fill,Real world,done
+clipboard-data,Real world,done
+clipboard-data-fill,Real world,done
 clipboard-fill,Real world,done
-clipboard-heart,Real world,to do
-clipboard-heart-fill,Real world,to do
-clipboard-minus,Real world,to do
-clipboard-minus-fill,Real world,to do
-clipboard-plus,Real world,to do
-clipboard-plus-fill,Real world,to do
-clipboard-pulse,Real world,to do
-clipboard-x,Real world,to do
-clipboard-x-fill,Real world,to do
-clipboard2,Real world,to do
-clipboard2-check,Real world,to do
-clipboard2-check-fill,Real world,to do
-clipboard2-data,Real world,to do
-clipboard2-data-fill,Real world,to do
-clipboard2-fill,Real world,to do
-clipboard2-heart,Real world,to do
-clipboard2-heart-fill,Real world,to do
-clipboard2-minus,Real world,to do
-clipboard2-minus-fill,Real world,to do
-clipboard2-plus,Real world,to do
-clipboard2-plus-fill,Real world,to do
-clipboard2-pulse,Medical,to do
-clipboard2-pulse-fill,Medical,to do
-clipboard2-x,Real world,to do
-clipboard2-x-fill,Real world,to do
+clipboard-heart,Real world,done
+clipboard-heart-fill,Real world,done
+clipboard-minus,Real world,done
+clipboard-minus-fill,Real world,done
+clipboard-plus,Real world,done
+clipboard-plus-fill,Real world,done
+clipboard-pulse,Real world,done
+clipboard-x,Real world,done
+clipboard-x-fill,Real world,done
+clipboard2,Real world,done
+clipboard2-check,Real world,done
+clipboard2-check-fill,Real world,done
+clipboard2-data,Real world,done
+clipboard2-data-fill,Real world,done
+clipboard2-fill,Real world,done
+clipboard2-heart,Real world,done
+clipboard2-heart-fill,Real world,done
+clipboard2-minus,Real world,done
+clipboard2-minus-fill,Real world,done
+clipboard2-plus,Real world,done
+clipboard2-plus-fill,Real world,done
+clipboard2-pulse,Medical,done
+clipboard2-pulse-fill,Medical,done
+clipboard2-x,Real world,done
+clipboard2-x-fill,Real world,done
 clock,Date & Time,done
 clock-fill,Date & Time,done
-clock-history,Date & Time,to do
-cloud,Weather,to do
-cloud-arrow-down,Weather,to do
-cloud-arrow-down-fill,Weather,to do
-cloud-arrow-up,Weather,to do
-cloud-arrow-up-fill,Weather,to do
-cloud-check,Weather,to do
-cloud-check-fill,Weather,to do
-cloud-download,Weather,to do
-cloud-download-fill,Weather,to do
-cloud-drizzle,Weather,to do
-cloud-drizzle-fill,Weather,to do
-cloud-fill,Weather,to do
-cloud-fog,Weather,to do
-cloud-fog-fill,Weather,to do
-cloud-fog2,Weather,to do
-cloud-fog2-fill,Weather,to do
-cloud-hail,Weather,to do
-cloud-hail-fill,Weather,to do
-cloud-haze,Weather,to do
-cloud-haze-fill,Weather,to do
-cloud-haze2,Weather,to do
-cloud-haze2-fill,Weather,to do
-cloud-lightning,Weather,to do
-cloud-lightning-fill,Weather,to do
-cloud-lightning-rain,Weather,to do
-cloud-lightning-rain-fill,Weather,to do
-cloud-minus,Weather,to do
-cloud-minus-fill,Weather,to do
-cloud-moon,Weather,to do
-cloud-moon-fill,Weather,to do
-cloud-plus,Weather,to do
-cloud-plus-fill,Weather,to do
-cloud-rain,Weather,to do
-cloud-rain-fill,Weather,to do
-cloud-rain-heavy,Weather,to do
-cloud-rain-heavy-fill,Weather,to do
-cloud-slash,Weather,to do
-cloud-slash-fill,Weather,to do
-cloud-sleet,Weather,to do
-cloud-sleet-fill,Weather,to do
-cloud-snow,Weather,to do
-cloud-snow-fill,Weather,to do
-cloud-sun,Weather,to do
-cloud-sun-fill,Weather,to do
-cloud-upload,Weather,to do
-cloud-upload-fill,Weather,to do
-clouds,Weather,to do
-clouds-fill,Weather,to do
-cloudy,Weather,to do
-cloudy-fill,Weather,to do
+clock-history,Date & Time,done
+cloud,Weather,done
+cloud-arrow-down,Weather,done
+cloud-arrow-down-fill,Weather,done
+cloud-arrow-up,Weather,done
+cloud-arrow-up-fill,Weather,done
+cloud-check,Weather,done
+cloud-check-fill,Weather,done
+cloud-download,Weather,done
+cloud-download-fill,Weather,done
+cloud-drizzle,Weather,done
+cloud-drizzle-fill,Weather,done
+cloud-fill,Weather,done
+cloud-fog,Weather,done
+cloud-fog-fill,Weather,done
+cloud-fog2,Weather,done
+cloud-fog2-fill,Weather,done
+cloud-hail,Weather,done
+cloud-hail-fill,Weather,done
+cloud-haze,Weather,done
+cloud-haze-fill,Weather,done
+cloud-haze2,Weather,done
+cloud-haze2-fill,Weather,done
+cloud-lightning,Weather,done
+cloud-lightning-fill,Weather,done
+cloud-lightning-rain,Weather,done
+cloud-lightning-rain-fill,Weather,done
+cloud-minus,Weather,done
+cloud-minus-fill,Weather,done
+cloud-moon,Weather,done
+cloud-moon-fill,Weather,done
+cloud-plus,Weather,done
+cloud-plus-fill,Weather,done
+cloud-rain,Weather,done
+cloud-rain-fill,Weather,done
+cloud-rain-heavy,Weather,done
+cloud-rain-heavy-fill,Weather,done
+cloud-slash,Weather,done
+cloud-slash-fill,Weather,done
+cloud-sleet,Weather,done
+cloud-sleet-fill,Weather,done
+cloud-snow,Weather,done
+cloud-snow-fill,Weather,done
+cloud-sun,Weather,done
+cloud-sun-fill,Weather,done
+cloud-upload,Weather,done
+cloud-upload-fill,Weather,done
+clouds,Weather,done
+clouds-fill,Weather,done
+cloudy,Weather,done
+cloudy-fill,Weather,done
 code,Typography,done
 code-slash,Typography,done
 code-square,Typography,done
-coin,Commerce,to do
+coin,Commerce,done
 collection,Media,done
 collection-fill,Media,done
 collection-play,Media,done
@@ -635,36 +635,36 @@ collection-play-fill,Media,done
 columns,Layout,done
 columns-gap,Layout,done
 command,UI & Keyboard,done
-compass,Geo,to do
-compass-fill,Geo,to do
-cone,Real world,to do
-cone-striped,Real world,to do
-controller,Devices,to do
-cookie,Real world,to do
+compass,Geo,done
+compass-fill,Geo,done
+cone,Real world,done
+cone-striped,Real world,done
+controller,Devices,done
+cookie,Real world,done
 copy,UI & Keyboard,done
-cpu,Devices,to do
-cpu-fill,Devices,to do
-credit-card,Real world,to do
-credit-card-2-back,Real world,to do
-credit-card-2-back-fill,Real world,to do
-credit-card-2-front,Real world,to do
-credit-card-2-front-fill,Real world,to do
-credit-card-fill,Real world,to do
+cpu,Devices,done
+cpu-fill,Devices,done
+credit-card,Real world,done
+credit-card-2-back,Real world,done
+credit-card-2-back-fill,Real world,done
+credit-card-2-front,Real world,done
+credit-card-2-front-fill,Real world,done
+credit-card-fill,Real world,done
 crop,Graphics,done
-crosshair,Geo,to do
-crosshair2,Geo,to do
-cup,Real world,to do
-cup-fill,Real world,to do
-cup-hot,Real world,to do
-cup-hot-fill,Real world,to do
-cup-straw,Real world,to do
-currency-bitcoin,Commerce,to do
-currency-dollar,Commerce,to do
-currency-euro,Commerce,to do
-currency-exchange,Commerce,to do
-currency-pound,Commerce,to do
-currency-rupee,Commerce,to do
-currency-yen,Commerce,to do
+crosshair,Geo,done
+crosshair2,Geo,done
+cup,Real world,done
+cup-fill,Real world,done
+cup-hot,Real world,done
+cup-hot-fill,Real world,done
+cup-straw,Real world,done
+currency-bitcoin,Commerce,done
+currency-dollar,Commerce,done
+currency-euro,Commerce,done
+currency-exchange,Commerce,done
+currency-pound,Commerce,done
+currency-rupee,Commerce,done
+currency-yen,Commerce,done
 cursor,Geo,done
 cursor-fill,Geo,done
 cursor-text,Typography,done
@@ -677,31 +677,31 @@ dash-square,Alerts & Status,done
 dash-square-dotted,Alerts & Status,done
 dash-square-fill,Alerts & Status,done
 database,Devices,done
-database-add,Devices,to do
-database-check,Devices,to do
-database-dash,Devices,to do
-database-down,Devices,to do
-database-exclamation,Devices,to do
+database-add,Devices,done
+database-check,Devices,done
+database-dash,Devices,done
+database-down,Devices,done
+database-exclamation,Devices,done
 database-fill,Devices,done
-database-fill-add,Devices,to do
-database-fill-check,Devices,to do
-database-fill-dash,Devices,to do
-database-fill-down,Devices,to do
-database-fill-exclamation,Devices,to do
-database-fill-gear,Devices,to do
-database-fill-lock,Devices,to do
-database-fill-slash,Devices,to do
-database-fill-up,Devices,to do
-database-fill-x,Devices,to do
-database-gear,Devices,to do
-database-lock,Devices,to do
-database-slash,Devices,to do
-database-up,Devices,to do
-database-x,Devices,to do
-device-hdd,Devices,to do
-device-hdd-fill,Devices,to do
-device-ssd,Devices,to do
-device-ssd-fill,Devices,to do
+database-fill-add,Devices,done
+database-fill-check,Devices,done
+database-fill-dash,Devices,done
+database-fill-down,Devices,done
+database-fill-exclamation,Devices,done
+database-fill-gear,Devices,done
+database-fill-lock,Devices,done
+database-fill-slash,Devices,done
+database-fill-up,Devices,done
+database-fill-x,Devices,done
+database-gear,Devices,done
+database-lock,Devices,done
+database-slash,Devices,done
+database-up,Devices,done
+database-x,Devices,done
+device-hdd,Devices,done
+device-hdd-fill,Devices,done
+device-ssd,Devices,done
+device-ssd-fill,Devices,done
 diagram-2,Graphics,done
 diagram-2-fill,Graphics,done
 diagram-3,Graphics,done
@@ -723,16 +723,16 @@ dice-6,Entertainment,done
 dice-6-fill,Entertainment,done
 disc,Media,done
 disc-fill,Media,done
-display,Devices,to do
-display-fill,Devices,to do
-displayport,Devices,to do
-displayport-fill,Devices,to do
+display,Devices,done
+display-fill,Devices,done
+displayport,Devices,done
+displayport-fill,Devices,done
 distribute-horizontal,Graphics,done
 distribute-vertical,Graphics,done
-door-closed,Real world,to do
-door-closed-fill,Real world,to do
-door-open,Real world,to do
-door-open-fill,Real world,to do
+door-closed,Real world,done
+door-closed-fill,Real world,done
+door-open,Real world,done
+door-open-fill,Real world,done
 dot,UI & Keyboard,done
 download,Files & Folders,done
 dpad,Entertainment,done
@@ -740,94 +740,94 @@ dpad-fill,Entertainment,done
 droplet,Graphics,done
 droplet-fill,Graphics,done
 droplet-half,Graphics,done
-duffle,Travel,to do
-duffle-fill,Travel,to do
-ear,Real world,to do
-ear-fill,Real world,to do
-earbuds,Devices,to do
+duffle,Travel,done
+duffle-fill,Travel,done
+ear,Real world,done
+ear-fill,Real world,done
+earbuds,Devices,done
 easel,Graphics,done
 easel-fill,Graphics,done
 easel2,Graphics,done
 easel2-fill,Graphics,done
 easel3,Graphics,done
 easel3-fill,Graphics,done
-egg,Real world,to do
-egg-fill,Real world,to do
-egg-fried,Real world,to do
+egg,Real world,done
+egg-fill,Real world,done
+egg-fried,Real world,done
 eject,UI & Keyboard,done
 eject-fill,UI & Keyboard,done
-emoji-angry,Emoji,to do
-emoji-angry-fill,Emoji,to do
-emoji-astonished,Emoji,to do
-emoji-astonished-fill,Emoji,to do
-emoji-dizzy,Emoji,to do
-emoji-dizzy-fill,Emoji,to do
-emoji-expressionless,Emoji,to do
-emoji-expressionless-fill,Emoji,to do
-emoji-frown,Emoji,to do
-emoji-frown-fill,Emoji,to do
-emoji-grimace,Emoji,to do
-emoji-grimace-fill,Emoji,to do
-emoji-grin,Emoji,to do
-emoji-grin-fill,Emoji,to do
-emoji-heart-eyes,Emoji,to do
-emoji-heart-eyes-fill,Emoji,to do
-emoji-kiss,Emoji,to do
-emoji-kiss-fill,Emoji,to do
-emoji-laughing,Emoji,to do
-emoji-laughing-fill,Emoji,to do
-emoji-neutral,Emoji,to do
-emoji-neutral-fill,Emoji,to do
-emoji-smile,Emoji,to do
-emoji-smile-fill,Emoji,to do
-emoji-smile-upside-down,Emoji,to do
-emoji-smile-upside-down-fill,Emoji,to do
-emoji-sunglasses,Emoji,to do
-emoji-sunglasses-fill,Emoji,to do
-emoji-surprise,Emoji,to do
-emoji-surprise-fill,Emoji,to do
-emoji-tear,Emoji,to do
-emoji-tear-fill,Emoji,to do
-emoji-wink,Emoji,to do
-emoji-wink-fill,Emoji,to do
-envelope,Communications,to do
-envelope-arrow-down,Communications,to do
-envelope-arrow-down-fill,Communications,to do
-envelope-arrow-up,Communications,to do
-envelope-arrow-up-fill,Communications,to do
-envelope-at,Communications,to do
-envelope-at-fill,Communications,to do
-envelope-check,Communications,to do
-envelope-check-fill,Communications,to do
-envelope-dash,Communications,to do
-envelope-dash-fill,Communications,to do
-envelope-exclamation,Communications,to do
-envelope-exclamation-fill,Communications,to do
-envelope-fill,Communications,to do
-envelope-heart,Communications,to do
-envelope-heart-fill,Communications,to do
-envelope-open,Communications,to do
-envelope-open-fill,Communications,to do
-envelope-open-heart,Communications,to do
-envelope-open-heart-fill,Communications,to do
-envelope-paper,Communications,to do
-envelope-paper-fill,Communications,to do
-envelope-paper-heart,Communications,to do
-envelope-paper-heart-fill,Communications,to do
-envelope-plus,Communications,to do
-envelope-plus-fill,Communications,to do
-envelope-slash,Communications,to do
-envelope-slash-fill,Communications,to do
-envelope-x,Communications,to do
-envelope-x-fill,Communications,to do
+emoji-angry,Emoji,done
+emoji-angry-fill,Emoji,done
+emoji-astonished,Emoji,done
+emoji-astonished-fill,Emoji,done
+emoji-dizzy,Emoji,done
+emoji-dizzy-fill,Emoji,done
+emoji-expressionless,Emoji,done
+emoji-expressionless-fill,Emoji,done
+emoji-frown,Emoji,done
+emoji-frown-fill,Emoji,done
+emoji-grimace,Emoji,done
+emoji-grimace-fill,Emoji,done
+emoji-grin,Emoji,done
+emoji-grin-fill,Emoji,done
+emoji-heart-eyes,Emoji,done
+emoji-heart-eyes-fill,Emoji,done
+emoji-kiss,Emoji,done
+emoji-kiss-fill,Emoji,done
+emoji-laughing,Emoji,done
+emoji-laughing-fill,Emoji,done
+emoji-neutral,Emoji,done
+emoji-neutral-fill,Emoji,done
+emoji-smile,Emoji,done
+emoji-smile-fill,Emoji,done
+emoji-smile-upside-down,Emoji,done
+emoji-smile-upside-down-fill,Emoji,done
+emoji-sunglasses,Emoji,done
+emoji-sunglasses-fill,Emoji,done
+emoji-surprise,Emoji,done
+emoji-surprise-fill,Emoji,done
+emoji-tear,Emoji,done
+emoji-tear-fill,Emoji,done
+emoji-wink,Emoji,done
+emoji-wink-fill,Emoji,done
+envelope,Communications,done
+envelope-arrow-down,Communications,done
+envelope-arrow-down-fill,Communications,done
+envelope-arrow-up,Communications,done
+envelope-arrow-up-fill,Communications,done
+envelope-at,Communications,done
+envelope-at-fill,Communications,done
+envelope-check,Communications,done
+envelope-check-fill,Communications,done
+envelope-dash,Communications,done
+envelope-dash-fill,Communications,done
+envelope-exclamation,Communications,done
+envelope-exclamation-fill,Communications,done
+envelope-fill,Communications,done
+envelope-heart,Communications,done
+envelope-heart-fill,Communications,done
+envelope-open,Communications,done
+envelope-open-fill,Communications,done
+envelope-open-heart,Communications,done
+envelope-open-heart-fill,Communications,done
+envelope-paper,Communications,done
+envelope-paper-fill,Communications,done
+envelope-paper-heart,Communications,done
+envelope-paper-heart-fill,Communications,done
+envelope-plus,Communications,done
+envelope-plus-fill,Communications,done
+envelope-slash,Communications,done
+envelope-slash-fill,Communications,done
+envelope-x,Communications,done
+envelope-x-fill,Communications,done
 eraser,Graphics,done
 eraser-fill,Graphics,done
 escape,UI & Keyboard,done
-ethernet,Devices,to do
-ev-front,Transportation,to do
-ev-front-fill,Transportation,to do
-ev-station,Transportation,to do
-ev-station-fill,Transportation,to do
+ethernet,Devices,done
+ev-front,Transportation,done
+ev-front-fill,Transportation,done
+ev-station,Transportation,done
+ev-station-fill,Transportation,done
 exclamation,Alerts & Status,done
 exclamation-circle,Alerts & Status,done
 exclamation-circle-fill,Alerts & Status,done
@@ -841,24 +841,24 @@ exclamation-square-fill,Alerts & Status,done
 exclamation-triangle,Alerts & Status,done
 exclamation-triangle-fill,Alerts & Status,done
 exclude,Graphics,done
-explicit,Badges,to do
-explicit-fill,Badges,to do
+explicit,Badges,done
+explicit-fill,Badges,done
 exposure,Graphics,done
 eye,Real world,done
 eye-fill,Real world,done
 eye-slash,Real world,done
 eye-slash-fill,Real world,done
 eyedropper,Graphics,done
-eyeglasses,Real world,to do
-fan,Real world,to do
+eyeglasses,Real world,done
+fan,Real world,done
 fast-forward,Media,done
 fast-forward-btn,Media,done
 fast-forward-btn-fill,Media,done
 fast-forward-circle,Media,done
 fast-forward-circle-fill,Media,done
 fast-forward-fill,Media,done
-feather,Real world,to do
-feather2,Real world,to do
+feather,Real world,done
+feather2,Real world,done
 file,Files & Folders,done
 file-arrow-down,Files & Folders,done
 file-arrow-down-fill,Files & Folders,done
@@ -1046,21 +1046,21 @@ filter-left,UI & Keyboard,done
 filter-right,UI & Keyboard,done
 filter-square,UI & Keyboard,done
 filter-square-fill,UI & Keyboard,done
-fingerprint,Security,to do
-fire,Real world,to do
-flag,Communications,to do
-flag-fill,Communications,to do
-flask,Real world,to do
-flask-fill,Real world,to do
-flask-florence,Real world,to do
-flask-florence-fill,Real world,to do
+fingerprint,Security,done
+fire,Real world,done
+flag,Communications,done
+flag-fill,Communications,done
+flask,Real world,done
+flask-fill,Real world,done
+flask-florence,Real world,done
+flask-florence-fill,Real world,done
 floppy,Devices,done
 floppy-fill,Devices,done
-floppy2,Devices,to do
-floppy2-fill,Devices,to do
-flower1,Real world,to do
-flower2,Real world,to do
-flower3,Real world,to do
+floppy2,Devices,done
+floppy2-fill,Devices,done
+flower1,Real world,done
+flower2,Real world,done
+flower3,Real world,done
 folder,Files & Folders,done
 folder-check,Files & Folders,done
 folder-fill,Files & Folders,done
@@ -1072,45 +1072,45 @@ folder-x,Files & Folders,done
 folder2,Files & Folders,done
 folder2-open,Files & Folders,done
 fonts,Typography,done
-fork-knife,Real world,to do
-forward,Communications,to do
-forward-fill,Communications,to do
+fork-knife,Real world,done
+forward,Communications,done
+forward-fill,Communications,done
 front,Graphics,done
-fuel-pump,Transportation,to do
-fuel-pump-diesel,Transportation,to do
-fuel-pump-diesel-fill,Transportation,to do
-fuel-pump-fill,Transportation,to do
+fuel-pump,Transportation,done
+fuel-pump-diesel,Transportation,done
+fuel-pump-diesel-fill,Transportation,done
+fuel-pump-fill,Transportation,done
 fullscreen,UI & Keyboard,done
 fullscreen-exit,UI & Keyboard,done
 funnel,Real world,done
 funnel-fill,Real world,done
 gear,Tools,done
 gear-fill,Tools,done
-gear-wide,Tools,to do
-gear-wide-connected,Tools,to do
+gear-wide,Tools,done
+gear-wide-connected,Tools,done
 gem,Shapes,done
-gender-ambiguous,People,to do
-gender-female,People,to do
-gender-male,People,to do
-gender-neuter,People,to do
-gender-trans,People,to do
-geo,Geo,to do
-geo-alt,Geo,to do
-geo-alt-fill,Geo,to do
-geo-fill,Geo,to do
-gift,Real world,to do
-gift-fill,Real world,to do
-globe,Communications,to do
-globe-americas,Geo,to do
-globe-americas-fill,Geo,to do
-globe-asia-australia,Geo,to do
-globe-asia-australia-fill,Geo,to do
-globe-central-south-asia,Geo,to do
-globe-central-south-asia-fill,Geo,to do
-globe-europe-africa,Geo,to do
-globe-europe-africa-fill,Geo,to do
-globe2,Communications,to do
-gpu-card,Devices,to do
+gender-ambiguous,People,done
+gender-female,People,done
+gender-male,People,done
+gender-neuter,People,done
+gender-trans,People,done
+geo,Geo,done
+geo-alt,Geo,done
+geo-alt-fill,Geo,done
+geo-fill,Geo,done
+gift,Real world,done
+gift-fill,Real world,done
+globe,Communications,done
+globe-americas,Geo,done
+globe-americas-fill,Geo,done
+globe-asia-australia,Geo,done
+globe-asia-australia-fill,Geo,done
+globe-central-south-asia,Geo,done
+globe-central-south-asia-fill,Geo,done
+globe-europe-africa,Geo,done
+globe-europe-africa-fill,Geo,done
+globe2,Communications,done
+gpu-card,Devices,done
 graph-down,Data,done
 graph-down-arrow,Data,done
 graph-up,Data,done
@@ -1131,94 +1131,94 @@ h-circle,Shapes,done
 h-circle-fill,Shapes,done
 h-square,Shapes,done
 h-square-fill,Shapes,done
-hammer,Tools,to do
-hand-index,People,to do
-hand-index-fill,People,to do
-hand-index-thumb,People,to do
-hand-index-thumb-fill,People,to do
-hand-thumbs-down,People,to do
-hand-thumbs-down-fill,People,to do
-hand-thumbs-up,People,to do
-hand-thumbs-up-fill,People,to do
-handbag,Real world,to do
-handbag-fill,Real world,to do
+hammer,Tools,done
+hand-index,People,done
+hand-index-fill,People,done
+hand-index-thumb,People,done
+hand-index-thumb-fill,People,done
+hand-thumbs-down,People,done
+hand-thumbs-down-fill,People,done
+hand-thumbs-up,People,done
+hand-thumbs-up-fill,People,done
+handbag,Real world,done
+handbag-fill,Real world,done
 hash,Typography,done
-hdd,Devices,to do
-hdd-fill,Devices,to do
-hdd-network,Devices,to do
-hdd-network-fill,Devices,to do
-hdd-rack,Devices,to do
-hdd-rack-fill,Devices,to do
-hdd-stack,Devices,to do
-hdd-stack-fill,Devices,to do
-hdmi,Devices,to do
-hdmi-fill,Devices,to do
-headphones,Devices,to do
-headset,Devices,to do
-headset-vr,Devices,to do
+hdd,Devices,done
+hdd-fill,Devices,done
+hdd-network,Devices,done
+hdd-network-fill,Devices,done
+hdd-rack,Devices,done
+hdd-rack-fill,Devices,done
+hdd-stack,Devices,done
+hdd-stack-fill,Devices,done
+hdmi,Devices,done
+hdmi-fill,Devices,done
+headphones,Devices,done
+headset,Devices,done
+headset-vr,Devices,done
 heart,Shapes,done
-heart-arrow,Emoji,to do
+heart-arrow,Emoji,done
 heart-fill,Shapes,done
 heart-half,Shapes,done
-heart-pulse,Medical,to do
-heart-pulse-fill,Medical,to do
-heartbreak,Emoji,to do
-heartbreak-fill,Emoji,to do
-hearts,Emoji,to do
+heart-pulse,Medical,done
+heart-pulse-fill,Medical,done
+heartbreak,Emoji,done
+heartbreak-fill,Emoji,done
+hearts,Emoji,done
 heptagon,Shapes,done
 heptagon-fill,Shapes,done
 heptagon-half,Shapes,done
 hexagon,Shapes,done
 hexagon-fill,Shapes,done
 hexagon-half,Shapes,done
-highlighter,Tools,to do
+highlighter,Tools,done
 highlights,Graphics,done
-hospital,Medical,to do
-hospital-fill,Medical,to do
-hourglass,Real world,to do
-hourglass-bottom,Real world,to do
+hospital,Medical,done
+hospital-fill,Medical,done
+hourglass,Real world,done
+hourglass-bottom,Real world,done
 hourglass-split,Real world,done
-hourglass-top,Real world,to do
+hourglass-top,Real world,done
 house,Real world,done
-house-add,Real world,to do
-house-add-fill,Real world,to do
-house-check,Real world,to do
-house-check-fill,Real world,to do
-house-dash,Real world,to do
-house-dash-fill,Real world,to do
-house-door,Real world,to do
-house-door-fill,Real world,to do
-house-down,Real world,to do
-house-down-fill,Real world,to do
-house-exclamation,Real world,to do
-house-exclamation-fill,Real world,to do
+house-add,Real world,done
+house-add-fill,Real world,done
+house-check,Real world,done
+house-check-fill,Real world,done
+house-dash,Real world,done
+house-dash-fill,Real world,done
+house-door,Real world,done
+house-door-fill,Real world,done
+house-down,Real world,done
+house-down-fill,Real world,done
+house-exclamation,Real world,done
+house-exclamation-fill,Real world,done
 house-fill,Real world,done
-house-gear,Real world,to do
-house-gear-fill,Real world,to do
-house-heart,Real world,to do
-house-heart-fill,Real world,to do
-house-lock,Real world,to do
-house-lock-fill,Real world,to do
-house-slash,Real world,to do
-house-slash-fill,Real world,to do
-house-up,Real world,to do
-house-up-fill,Real world,to do
-house-x,Real world,to do
-house-x-fill,Real world,to do
-houses,Real world,to do
-houses-fill,Real world,to do
+house-gear,Real world,done
+house-gear-fill,Real world,done
+house-heart,Real world,done
+house-heart-fill,Real world,done
+house-lock,Real world,done
+house-lock-fill,Real world,done
+house-slash,Real world,done
+house-slash-fill,Real world,done
+house-up,Real world,done
+house-up-fill,Real world,done
+house-x,Real world,done
+house-x-fill,Real world,done
+houses,Real world,done
+houses-fill,Real world,done
 hr,Typography,done
-hurricane,Weather,to do
-hypnotize,Real world,to do
+hurricane,Weather,done
+hypnotize,Real world,done
 image,Files & Folders,done
 image-alt,Files & Folders,done
 image-fill,Files & Folders,done
 images,Files & Folders,done
-inbox,Communications,to do
-inbox-fill,Communications,to do
-inboxes,Communications,to do
-inboxes-fill,Communications,to do
-incognito,Security,to do
+inbox,Communications,done
+inbox-fill,Communications,done
+inboxes,Communications,done
+inboxes-fill,Communications,done
+incognito,Security,done
 indent,UI & Keyboard,done
 infinity,Typography,done
 info,Alerts & Status,done
@@ -1253,13 +1253,13 @@ kanban,Layout,done
 kanban-fill,Layout,done
 key,Real world,done
 key-fill,Real world,done
-keyboard,Devices,to do
-keyboard-fill,Devices,to do
-ladder,Real world,to do
-lamp,Real world,to do
-lamp-fill,Real world,to do
-laptop,Devices,to do
-laptop-fill,Devices,to do
+keyboard,Devices,done
+keyboard-fill,Devices,done
+ladder,Real world,done
+lamp,Real world,done
+lamp-fill,Real world,done
+laptop,Devices,done
+laptop-fill,Devices,done
 layer-backward,Graphics,done
 layer-forward,Graphics,done
 layers,Graphics,done
@@ -1276,17 +1276,17 @@ layout-text-window,Layout,done
 layout-text-window-reverse,Layout,done
 layout-three-columns,Layout,done
 layout-wtf,Layout,done
-leaf,Real world,to do
-leaf-fill,Real world,to do
-life-preserver,Real world,to do
+leaf,Real world,done
+leaf-fill,Real world,done
+life-preserver,Real world,done
 lightbulb,Real world,done
 lightbulb-fill,Real world,done
-lightbulb-off,Real world,to do
-lightbulb-off-fill,Real world,to do
-lightning,Weather,to do
-lightning-charge,Weather,to do
-lightning-charge-fill,Weather,to do
-lightning-fill,Weather,to do
+lightbulb-off,Real world,done
+lightbulb-off-fill,Real world,done
+lightning,Weather,done
+lightning-charge,Weather,done
+lightning-charge-fill,Weather,done
+lightning-fill,Weather,done
 link,UI & Keyboard,done
 link-45deg,UI & Keyboard,done
 list,Typography,done
@@ -1300,28 +1300,28 @@ list-task,Typography,done
 list-ul,Typography,done
 lock,Security,done
 lock-fill,Security,done
-luggage,Travel,to do
-luggage-fill,Travel,to do
-lungs,Medical,to do
-lungs-fill,Medical,to do
-magic,Real world,to do
-magnet,Real world,to do
-magnet-fill,Real world,to do
-mailbox,Real world,to do
-mailbox-flag,Real world,to do
-mailbox2,Real world,to do
-mailbox2-flag,Real world,to do
-map,Geo,to do
-map-fill,Geo,to do
-markdown,Badges,to do
-markdown-fill,Badges,to do
-marker-tip,Tools,to do
+luggage,Travel,done
+luggage-fill,Travel,done
+lungs,Medical,done
+lungs-fill,Medical,done
+magic,Real world,done
+magnet,Real world,done
+magnet-fill,Real world,done
+mailbox,Real world,done
+mailbox-flag,Real world,done
+mailbox2,Real world,done
+mailbox2-flag,Real world,done
+map,Geo,done
+map-fill,Geo,done
+markdown,Badges,done
+markdown-fill,Badges,done
+marker-tip,Tools,done
 mask,Graphics,done
-measuring-cup,Real world,to do
-measuring-cup-fill,Real world,to do
-megaphone,Real world,to do
-megaphone-fill,Real world,to do
-memory,Devices,to do
+measuring-cup,Real world,done
+measuring-cup-fill,Real world,done
+megaphone,Real world,done
+megaphone-fill,Real world,done
+memory,Devices,done
 menu-app,UI & Keyboard,done
 menu-app-fill,UI & Keyboard,done
 menu-button,UI & Keyboard,done
@@ -1334,47 +1334,47 @@ mic,Media,done
 mic-fill,Media,done
 mic-mute,Media,done
 mic-mute-fill,Media,done
-minecart,Real world,to do
-minecart-loaded,Real world,to do
-modem,Devices,to do
-modem-fill,Devices,to do
-moisture,Weather,to do
-moon,Real world,to do
-moon-fill,Weather,to do
-moon-stars,Weather,to do
-moon-stars-fill,Weather,to do
-mortarboard,Real world,to do
-mortarboard-fill,Real world,to do
-motherboard,Devices,to do
-motherboard-fill,Devices,to do
-mouse,Devices,to do
-mouse-fill,Devices,to do
-mouse2,Devices,to do
-mouse2-fill,Devices,to do
-mouse3,Devices,to do
-mouse3-fill,Devices,to do
+minecart,Real world,done
+minecart-loaded,Real world,done
+modem,Devices,done
+modem-fill,Devices,done
+moisture,Weather,done
+moon,Real world,done
+moon-fill,Weather,done
+moon-stars,Weather,done
+moon-stars-fill,Weather,done
+mortarboard,Real world,done
+mortarboard-fill,Real world,done
+motherboard,Devices,done
+motherboard-fill,Devices,done
+mouse,Devices,done
+mouse-fill,Devices,done
+mouse2,Devices,done
+mouse2-fill,Devices,done
+mouse3,Devices,done
+mouse3-fill,Devices,done
 music-note,Media,done
 music-note-beamed,Media,done
 music-note-list,Media,done
-music-player,Devices,to do
-music-player-fill,Devices,to do
-newspaper,Real world,to do
+music-player,Devices,done
+music-player-fill,Devices,done
+newspaper,Real world,done
 node-minus,Graphics,done
 node-minus-fill,Graphics,done
 node-plus,Graphics,done
 node-plus-fill,Graphics,done
 noise-reduction,Graphics,done
-nut,Tools,to do
-nut-fill,Tools,to do
-nvme,Devices,to do
-nvme-fill,Devices,to do
+nut,Tools,done
+nut-fill,Tools,done
+nvme,Devices,done
+nvme-fill,Devices,done
 octagon,Shapes,done
 octagon-fill,Shapes,done
 octagon-half,Shapes,done
-optical-audio,Devices,to do
-optical-audio-fill,Devices,to do
+optical-audio,Devices,done
+optical-audio-fill,Devices,done
 option,UI & Keyboard,done
-outlet,Real world,to do
+outlet,Real world,done
 p-circle,Shapes,done
 p-circle-fill,Shapes,done
 p-square,Shapes,done
@@ -1383,113 +1383,113 @@ paint-bucket,Graphics,done
 palette,Graphics,done
 palette-fill,Graphics,done
 palette2,Graphics,done
-paperclip,Real world,to do
+paperclip,Real world,done
 paragraph,Typography,done
-pass,Real world,to do
-pass-fill,Real world,to do
-passport,Travel,to do
-passport-fill,Travel,to do
-patch-check,Badges,to do
-patch-check-fill,Badges,to do
-patch-exclamation,Badges,to do
-patch-exclamation-fill,Badges,to do
-patch-minus,Badges,to do
-patch-minus-fill,Badges,to do
-patch-plus,Badges,to do
-patch-plus-fill,Badges,to do
-patch-question,Badges,to do
-patch-question-fill,Badges,to do
+pass,Real world,done
+pass-fill,Real world,done
+passport,Travel,done
+passport-fill,Travel,done
+patch-check,Badges,done
+patch-check-fill,Badges,done
+patch-exclamation,Badges,done
+patch-exclamation-fill,Badges,done
+patch-minus,Badges,done
+patch-minus-fill,Badges,done
+patch-plus,Badges,done
+patch-plus-fill,Badges,done
+patch-question,Badges,done
+patch-question-fill,Badges,done
 pause,Media,done
 pause-btn,Media,done
 pause-btn-fill,Media,done
 pause-circle,Media,done
 pause-circle-fill,Media,done
 pause-fill,Media,done
-pc,Devices,to do
-pc-display,Devices,to do
-pc-display-horizontal,Devices,to do
-pc-horizontal,Devices,to do
-pci-card,Devices,to do
-pci-card-network,Devices,to do
-pci-card-sound,Devices,to do
-peace,Emoji,to do
-peace-fill,Emoji,to do
-pen,Tools,to do
-pen-fill,Tools,to do
+pc,Devices,done
+pc-display,Devices,done
+pc-display-horizontal,Devices,done
+pc-horizontal,Devices,done
+pci-card,Devices,done
+pci-card-network,Devices,done
+pci-card-sound,Devices,done
+peace,Emoji,done
+peace-fill,Emoji,done
+pen,Tools,done
+pen-fill,Tools,done
 pencil,Tools,done
 pencil-fill,Tools,done
-pencil-square,Tools,to do
+pencil-square,Tools,done
 pentagon,Shapes,done
 pentagon-fill,Shapes,done
 pentagon-half,Shapes,done
-people,People,to do
-people-fill,People,to do
+people,People,done
+people-fill,People,done
 percent,Typography,done
 person,People,done
-person-add,People,to do
-person-arms-up,People,to do
-person-badge,People,to do
-person-badge-fill,People,to do
-person-bounding-box,People,to do
-person-check,People,to do
-person-check-fill,People,to do
-person-circle,People,to do
-person-dash,People,to do
-person-dash-fill,People,to do
-person-down,People,to do
-person-exclamation,People,to do
+person-add,People,done
+person-arms-up,People,done
+person-badge,People,done
+person-badge-fill,People,done
+person-bounding-box,People,done
+person-check,People,done
+person-check-fill,People,done
+person-circle,People,done
+person-dash,People,done
+person-dash-fill,People,done
+person-down,People,done
+person-exclamation,People,done
 person-fill,People,done
-person-fill-add,People,to do
-person-fill-check,People,to do
-person-fill-dash,People,to do
-person-fill-down,People,to do
-person-fill-exclamation,People,to do
-person-fill-gear,People,to do
-person-fill-lock,People,to do
-person-fill-slash,People,to do
-person-fill-up,People,to do
-person-fill-x,People,to do
-person-gear,People,to do
-person-heart,People,to do
-person-hearts,People,to do
-person-lines-fill,People,to do
-person-lock,People,to do
-person-plus,People,to do
-person-plus-fill,People,to do
-person-raised-hand,People,to do
-person-rolodex,People,to do
-person-slash,People,to do
-person-square,People,to do
-person-standing,People,to do
-person-standing-dress,People,to do
-person-up,People,to do
-person-vcard,People,to do
-person-vcard-fill,People,to do
-person-video,People,to do
-person-video2,People,to do
-person-video3,People,to do
-person-walking,People,to do
-person-wheelchair,People,to do
-person-workspace,People,to do
-person-x,People,to do
-person-x-fill,People,to do
-phone,Devices,to do
-phone-fill,Devices,to do
-phone-flip,Devices,to do
-phone-landscape,Devices,to do
-phone-landscape-fill,Devices,to do
-phone-vibrate,Devices,to do
-phone-vibrate-fill,Devices,to do
+person-fill-add,People,done
+person-fill-check,People,done
+person-fill-dash,People,done
+person-fill-down,People,done
+person-fill-exclamation,People,done
+person-fill-gear,People,done
+person-fill-lock,People,done
+person-fill-slash,People,done
+person-fill-up,People,done
+person-fill-x,People,done
+person-gear,People,done
+person-heart,People,done
+person-hearts,People,done
+person-lines-fill,People,done
+person-lock,People,done
+person-plus,People,done
+person-plus-fill,People,done
+person-raised-hand,People,done
+person-rolodex,People,done
+person-slash,People,done
+person-square,People,done
+person-standing,People,done
+person-standing-dress,People,done
+person-up,People,done
+person-vcard,People,done
+person-vcard-fill,People,done
+person-video,People,done
+person-video2,People,done
+person-video3,People,done
+person-walking,People,done
+person-wheelchair,People,done
+person-workspace,People,done
+person-x,People,done
+person-x-fill,People,done
+phone,Devices,done
+phone-fill,Devices,done
+phone-flip,Devices,done
+phone-landscape,Devices,done
+phone-landscape-fill,Devices,done
+phone-vibrate,Devices,done
+phone-vibrate-fill,Devices,done
 pie-chart,Data,done
 pie-chart-fill,Data,done
-piggy-bank,Commerce,to do
-piggy-bank-fill,Commerce,to do
-pin,Real world,to do
-pin-angle,Real world,to do
-pin-angle-fill,Real world,to do
-pin-fill,Real world,to do
-pin-map,Geo,to do
-pin-map-fill,Geo,to do
+piggy-bank,Commerce,done
+piggy-bank-fill,Commerce,done
+pin,Real world,done
+pin-angle,Real world,done
+pin-angle-fill,Real world,done
+pin-fill,Real world,done
+pin-map,Geo,done
+pin-map-fill,Geo,done
 pip,Media,done
 pip-fill,Media,done
 play,Media,done
@@ -1498,8 +1498,8 @@ play-btn-fill,Media,done
 play-circle,Media,done
 play-circle-fill,Media,done
 play-fill,Media,done
-plug,Real world,to do
-plug-fill,Real world,to do
+plug,Real world,done
+plug-fill,Real world,done
 plugin,UI & Keyboard,done
 plus,Alerts & Status,done
 plus-circle,Alerts & Status,done
@@ -1510,25 +1510,25 @@ plus-slash-minus,Typography,done
 plus-square,Alerts & Status,done
 plus-square-dotted,Alerts & Status,done
 plus-square-fill,Alerts & Status,done
-postage,Real world,to do
-postage-fill,Real world,to do
-postage-heart,Real world,to do
-postage-heart-fill,Real world,to do
-postcard,Real world,to do
-postcard-fill,Real world,to do
-postcard-heart,Real world,to do
-postcard-heart-fill,Real world,to do
+postage,Real world,done
+postage-fill,Real world,done
+postage-heart,Real world,done
+postage-heart-fill,Real world,done
+postcard,Real world,done
+postcard-fill,Real world,done
+postcard-heart,Real world,done
+postcard-heart-fill,Real world,done
 power,UI & Keyboard,done
-prescription,Medical,to do
-prescription2,Medical,to do
+prescription,Medical,done
+prescription2,Medical,done
 printer,Devices,done
 printer-fill,Devices,done
-projector,Devices,to do
-projector-fill,Devices,to do
+projector,Devices,done
+projector-fill,Devices,done
 puzzle,Entertainment,done
 puzzle-fill,Entertainment,done
-qr-code,Communications,to do
-qr-code-scan,Communications,to do
+qr-code,Communications,done
+qr-code-scan,Communications,done
 question,Alerts & Status,done
 question-circle,Alerts & Status,done
 question-circle-fill,Alerts & Status,done
@@ -1544,16 +1544,16 @@ r-circle,Shapes,done
 r-circle-fill,Shapes,done
 r-square,Shapes,done
 r-square-fill,Shapes,done
-radar,Geo,to do
-radioactive,Real world,to do
-rainbow,Weather,to do
-receipt,Commerce,to do
-receipt-cutoff,Commerce,to do
-reception-0,Communications,to do
-reception-1,Communications,to do
-reception-2,Communications,to do
-reception-3,Communications,to do
-reception-4,Communications,to do
+radar,Geo,done
+radioactive,Real world,done
+rainbow,Weather,done
+receipt,Commerce,done
+receipt-cutoff,Commerce,done
+reception-0,Communications,done
+reception-1,Communications,done
+reception-2,Communications,done
+reception-3,Communications,done
+reception-4,Communications,done
 record,Media,done
 record-btn,Media,done
 record-btn-fill,Media,done
@@ -1566,135 +1566,135 @@ recycle,Arrows,done
 regex,Typography,done
 repeat,Media,done
 repeat-1,Media,done
-reply,Communications,to do
-reply-all,Communications,to do
-reply-all-fill,Communications,to do
-reply-fill,Communications,to do
+reply,Communications,done
+reply-all,Communications,done
+reply-all-fill,Communications,done
+reply-fill,Communications,done
 rewind,Media,done
 rewind-btn,Media,done
 rewind-btn-fill,Media,done
 rewind-circle,Media,done
 rewind-circle-fill,Media,done
 rewind-fill,Media,done
-robot,Devices,to do
-rocket,Real world,to do
-rocket-fill,Real world,to do
-rocket-takeoff,Real world,to do
-rocket-takeoff-fill,Real world,to do
-router,Devices,to do
-router-fill,Devices,to do
-rss,Communications,to do
-rss-fill,Communications,to do
+robot,Devices,done
+rocket,Real world,done
+rocket-fill,Real world,done
+rocket-takeoff,Real world,done
+rocket-takeoff-fill,Real world,done
+router,Devices,done
+router-fill,Devices,done
+rss,Communications,done
+rss-fill,Communications,done
 rulers,Graphics,done
-safe,Real world,to do
-safe-fill,Real world,to do
-safe2,Real world,to do
-safe2-fill,Real world,to do
+safe,Real world,done
+safe-fill,Real world,done
+safe2,Real world,done
+safe2-fill,Real world,done
 save,UI & Keyboard,done
 save-fill,UI & Keyboard,done
 save2,UI & Keyboard,done
 save2-fill,UI & Keyboard,done
 scissors,Real world,done
-scooter,Transportation,to do
-screwdriver,Tools,to do
-sd-card,Devices,to do
-sd-card-fill,Devices,to do
+scooter,Transportation,done
+screwdriver,Tools,done
+sd-card,Devices,done
+sd-card-fill,Devices,done
 search,Communications,done
-search-heart,Communications,to do
-search-heart-fill,Communications,to do
+search-heart,Communications,done
+search-heart-fill,Communications,done
 segmented-nav,UI & Keyboard,done
-send,Communications,to do
-send-arrow-down,Communications,to do
-send-arrow-down-fill,Communications,to do
-send-arrow-up,Communications,to do
-send-arrow-up-fill,Communications,to do
-send-check,Communications,to do
-send-check-fill,Communications,to do
-send-dash,Communications,to do
-send-dash-fill,Communications,to do
-send-exclamation,Communications,to do
-send-exclamation-fill,Communications,to do
-send-fill,Communications,to do
-send-plus,Communications,to do
-send-plus-fill,Communications,to do
-send-slash,Communications,to do
-send-slash-fill,Communications,to do
-send-x,Communications,to do
-send-x-fill,Communications,to do
-server,Devices,to do
+send,Communications,done
+send-arrow-down,Communications,done
+send-arrow-down-fill,Communications,done
+send-arrow-up,Communications,done
+send-arrow-up-fill,Communications,done
+send-check,Communications,done
+send-check-fill,Communications,done
+send-dash,Communications,done
+send-dash-fill,Communications,done
+send-exclamation,Communications,done
+send-exclamation-fill,Communications,done
+send-fill,Communications,done
+send-plus,Communications,done
+send-plus-fill,Communications,done
+send-slash,Communications,done
+send-slash-fill,Communications,done
+send-x,Communications,done
+send-x-fill,Communications,done
+server,Devices,done
 shadows,Graphics,done
-share,Communications,to do
-share-fill,Communications,to do
-shield,Security,to do
-shield-check,Security,to do
-shield-exclamation,Security,to do
-shield-fill,Security,to do
-shield-fill-check,Security,to do
-shield-fill-exclamation,Security,to do
-shield-fill-minus,Security,to do
-shield-fill-plus,Security,to do
-shield-fill-x,Security,to do
-shield-lock,Security,to do
-shield-lock-fill,Security,to do
-shield-minus,Security,to do
-shield-plus,Security,to do
-shield-shaded,Security,to do
-shield-slash,Security,to do
-shield-slash-fill,Security,to do
-shield-x,Security,to do
+share,Communications,done
+share-fill,Communications,done
+shield,Security,done
+shield-check,Security,done
+shield-exclamation,Security,done
+shield-fill,Security,done
+shield-fill-check,Security,done
+shield-fill-exclamation,Security,done
+shield-fill-minus,Security,done
+shield-fill-plus,Security,done
+shield-fill-x,Security,done
+shield-lock,Security,done
+shield-lock-fill,Security,done
+shield-minus,Security,done
+shield-plus,Security,done
+shield-shaded,Security,done
+shield-slash,Security,done
+shield-slash-fill,Security,done
+shield-x,Security,done
 shift,UI & Keyboard,done
 shift-fill,UI & Keyboard,done
-shop,Commerce,to do
-shop-window,Commerce,to do
+shop,Commerce,done
+shop-window,Commerce,done
 shuffle,Arrows,done
-sign-dead-end,Transportation,to do
-sign-dead-end-fill,Transportation,to do
-sign-do-not-enter,Transportation,to do
-sign-do-not-enter-fill,Transportation,to do
-sign-intersection,Transportation,to do
-sign-intersection-fill,Transportation,to do
-sign-intersection-side,Transportation,to do
-sign-intersection-side-fill,Transportation,to do
-sign-intersection-t,Transportation,to do
-sign-intersection-t-fill,Transportation,to do
-sign-intersection-y,Transportation,to do
-sign-intersection-y-fill,Transportation,to do
-sign-merge-left,Transportation,to do
-sign-merge-left-fill,Transportation,to do
-sign-merge-right,Transportation,to do
-sign-merge-right-fill,Transportation,to do
-sign-no-left-turn,Transportation,to do
-sign-no-left-turn-fill,Transportation,to do
-sign-no-parking,Transportation,to do
-sign-no-parking-fill,Transportation,to do
-sign-no-right-turn,Transportation,to do
-sign-no-right-turn-fill,Transportation,to do
-sign-railroad,Transportation,to do
-sign-railroad-fill,Transportation,to do
-sign-stop,Transportation,to do
-sign-stop-fill,Transportation,to do
-sign-stop-lights,Transportation,to do
-sign-stop-lights-fill,Transportation,to do
-sign-turn-left,Transportation,to do
-sign-turn-left-fill,Transportation,to do
-sign-turn-right,Transportation,to do
-sign-turn-right-fill,Transportation,to do
-sign-turn-slight-left,Transportation,to do
-sign-turn-slight-left-fill,Transportation,to do
-sign-turn-slight-right,Transportation,to do
-sign-turn-slight-right-fill,Transportation,to do
-sign-yield,Transportation,to do
-sign-yield-fill,Transportation,to do
-signpost,Real world,to do
-signpost-2,Real world,to do
-signpost-2-fill,Real world,to do
-signpost-fill,Real world,to do
-signpost-split,Real world,to do
-signpost-split-fill,Real world,to do
-sim,Devices,to do
-sim-fill,Devices,to do
-sim-slash,Devices,to do
-sim-slash-fill,Devices,to do
+sign-dead-end,Transportation,done
+sign-dead-end-fill,Transportation,done
+sign-do-not-enter,Transportation,done
+sign-do-not-enter-fill,Transportation,done
+sign-intersection,Transportation,done
+sign-intersection-fill,Transportation,done
+sign-intersection-side,Transportation,done
+sign-intersection-side-fill,Transportation,done
+sign-intersection-t,Transportation,done
+sign-intersection-t-fill,Transportation,done
+sign-intersection-y,Transportation,done
+sign-intersection-y-fill,Transportation,done
+sign-merge-left,Transportation,done
+sign-merge-left-fill,Transportation,done
+sign-merge-right,Transportation,done
+sign-merge-right-fill,Transportation,done
+sign-no-left-turn,Transportation,done
+sign-no-left-turn-fill,Transportation,done
+sign-no-parking,Transportation,done
+sign-no-parking-fill,Transportation,done
+sign-no-right-turn,Transportation,done
+sign-no-right-turn-fill,Transportation,done
+sign-railroad,Transportation,done
+sign-railroad-fill,Transportation,done
+sign-stop,Transportation,done
+sign-stop-fill,Transportation,done
+sign-stop-lights,Transportation,done
+sign-stop-lights-fill,Transportation,done
+sign-turn-left,Transportation,done
+sign-turn-left-fill,Transportation,done
+sign-turn-right,Transportation,done
+sign-turn-right-fill,Transportation,done
+sign-turn-slight-left,Transportation,done
+sign-turn-slight-left-fill,Transportation,done
+sign-turn-slight-right,Transportation,done
+sign-turn-slight-right-fill,Transportation,done
+sign-yield,Transportation,done
+sign-yield-fill,Transportation,done
+signpost,Real world,done
+signpost-2,Real world,done
+signpost-2-fill,Real world,done
+signpost-fill,Real world,done
+signpost-split,Real world,done
+signpost-split-fill,Real world,done
+sim,Devices,done
+sim-fill,Devices,done
+sim-slash,Devices,done
+sim-slash-fill,Devices,done
 skip-backward,Media,done
 skip-backward-btn,Media,done
 skip-backward-btn-fill,Media,done
@@ -1728,10 +1728,10 @@ slash-square-fill,Alerts & Status,done
 sliders,Graphics,done
 sliders2,Graphics,done
 sliders2-vertical,Graphics,done
-smartwatch,Devices,to do
-snow,Weather,to do
-snow2,Weather,to do
-snow3,Weather,to do
+smartwatch,Devices,done
+snow,Weather,done
+snow2,Weather,done
+snow3,Weather,done
 sort-alpha-down,UI & Keyboard,done
 sort-alpha-down-alt,UI & Keyboard,done
 sort-alpha-up,UI & Keyboard,done
@@ -1745,10 +1745,10 @@ sort-numeric-up-alt,UI & Keyboard,done
 sort-up,UI & Keyboard,done
 sort-up-alt,UI & Keyboard,done
 soundwave,Media,done
-speaker,Devices,to do
-speaker-fill,Devices,to do
-speedometer,Real world,to do
-speedometer2,Real world,to do
+speaker,Devices,done
+speaker-fill,Devices,done
+speedometer,Real world,done
+speedometer2,Real world,done
 spellcheck,Typography,done
 square,Shapes,done
 square-fill,Shapes,done
@@ -1757,21 +1757,21 @@ stack,Graphics,done
 star,Shapes,done
 star-fill,Shapes,done
 star-half,Shapes,done
-stars,Weather,to do
-stickies,Real world,to do
-stickies-fill,Real world,to do
-sticky,Real world,to do
-sticky-fill,Real world,to do
+stars,Weather,done
+stickies,Real world,done
+stickies-fill,Real world,done
+sticky,Real world,done
+sticky-fill,Real world,done
 stop,Media,done
 stop-btn,Media,done
 stop-btn-fill,Media,done
 stop-circle,Media,done
 stop-circle-fill,Media,done
 stop-fill,Media,done
-stoplights,Real world,to do
-stoplights-fill,Real world,to do
-stopwatch,Devices,to do
-stopwatch-fill,Devices,to do
+stoplights,Real world,done
+stoplights-fill,Real world,done
+stopwatch,Devices,done
+stopwatch-fill,Devices,done
 subscript,Typography,done
 subtract,Graphics,done
 suit-club,Entertainment,done
@@ -1782,47 +1782,47 @@ suit-heart,Entertainment,done
 suit-heart-fill,Entertainment,done
 suit-spade,Entertainment,done
 suit-spade-fill,Entertainment,done
-suitcase,Travel,to do
-suitcase-fill,Travel,to do
-suitcase-lg,Travel,to do
-suitcase-lg-fill,Travel,to do
-suitcase2,Travel,to do
-suitcase2-fill,Travel,to do
-sun,Weather,to do
-sun-fill,Weather,to do
-sunglasses,Real world,to do
-sunrise,Weather,to do
-sunrise-fill,Weather,to do
-sunset,Weather,to do
-sunset-fill,Weather,to do
+suitcase,Travel,done
+suitcase-fill,Travel,done
+suitcase-lg,Travel,done
+suitcase-lg-fill,Travel,done
+suitcase2,Travel,done
+suitcase2-fill,Travel,done
+sun,Weather,done
+sun-fill,Weather,done
+sunglasses,Real world,done
+sunrise,Weather,done
+sunrise-fill,Weather,done
+sunset,Weather,done
+sunset-fill,Weather,done
 superscript,Typography,done
 symmetry-horizontal,Graphics,done
 symmetry-vertical,Graphics,done
 table,Files & Folders,done
-tablet,Devices,to do
-tablet-fill,Devices,to do
-tablet-landscape,Devices,to do
-tablet-landscape-fill,Devices,to do
+tablet,Devices,done
+tablet-fill,Devices,done
+tablet-landscape,Devices,done
+tablet-landscape-fill,Devices,done
 tag,Real world,done
 tag-fill,Real world,done
-tags,Real world,to do
-tags-fill,Real world,to do
-taxi-front,Transportation,to do
-taxi-front-fill,Transportation,to do
-telephone,Communications,to do
-telephone-fill,Communications,to do
-telephone-forward,Communications,to do
-telephone-forward-fill,Communications,to do
-telephone-inbound,Communications,to do
-telephone-inbound-fill,Communications,to do
-telephone-minus,Communications,to do
-telephone-minus-fill,Communications,to do
-telephone-outbound,Communications,to do
-telephone-outbound-fill,Communications,to do
-telephone-plus,Communications,to do
-telephone-plus-fill,Communications,to do
-telephone-x,Communications,to do
-telephone-x-fill,Communications,to do
+tags,Real world,done
+tags-fill,Real world,done
+taxi-front,Transportation,done
+taxi-front-fill,Transportation,done
+telephone,Communications,done
+telephone-fill,Communications,done
+telephone-forward,Communications,done
+telephone-forward-fill,Communications,done
+telephone-inbound,Communications,done
+telephone-inbound-fill,Communications,done
+telephone-minus,Communications,done
+telephone-minus-fill,Communications,done
+telephone-outbound,Communications,done
+telephone-outbound-fill,Communications,done
+telephone-plus,Communications,done
+telephone-plus-fill,Communications,done
+telephone-x,Communications,done
+telephone-x-fill,Communications,done
 terminal,Apps,done
 terminal-dash,Apps,done
 terminal-fill,Apps,done
@@ -1839,37 +1839,37 @@ text-wrap,Typography,done
 textarea,Graphics,done
 textarea-resize,Graphics,done
 textarea-t,Graphics,done
-thermometer,Real world,to do
-thermometer-half,Weather,to do
-thermometer-high,Weather,to do
-thermometer-low,Weather,to do
-thermometer-snow,Weather,to do
-thermometer-sun,Weather,to do
+thermometer,Real world,done
+thermometer-half,Weather,done
+thermometer-high,Weather,done
+thermometer-low,Weather,done
+thermometer-snow,Weather,done
+thermometer-sun,Weather,done
 three-dots,UI & Keyboard,done
 three-dots-vertical,UI & Keyboard,done
-thunderbolt,Devices,to do
-thunderbolt-fill,Devices,to do
-ticket,Real world,to do
-ticket-detailed,Real world,to do
-ticket-detailed-fill,Real world,to do
-ticket-fill,Real world,to do
-ticket-perforated,Real world,to do
-ticket-perforated-fill,Real world,to do
+thunderbolt,Devices,done
+thunderbolt-fill,Devices,done
+ticket,Real world,done
+ticket-detailed,Real world,done
+ticket-detailed-fill,Real world,done
+ticket-fill,Real world,done
+ticket-perforated,Real world,done
+ticket-perforated-fill,Real world,done
 toggle-off,UI & Keyboard,done
 toggle-on,UI & Keyboard,done
 toggle2-off,UI & Keyboard,done
 toggle2-on,UI & Keyboard,done
 toggles,UI & Keyboard,done
 toggles2,UI & Keyboard,done
-tools,Tools,to do
-tornado,Weather,to do
-train-freight-front,Transportation,to do
-train-freight-front-fill,Transportation,to do
-train-front,Transportation,to do
-train-front-fill,Transportation,to do
-train-lightrail-front,Transportation,to do
-train-lightrail-front-fill,Transportation,to do
-translate,Communications,to do
+tools,Tools,done
+tornado,Weather,done
+train-freight-front,Transportation,done
+train-freight-front-fill,Transportation,done
+train-front,Transportation,done
+train-front-fill,Transportation,done
+train-lightrail-front,Transportation,done
+train-lightrail-front-fill,Transportation,done
+translate,Communications,done
 transparency,Graphics,done
 trash,UI & Keyboard,done
 trash-fill,UI & Keyboard,done
@@ -1877,21 +1877,21 @@ trash2,UI & Keyboard,done
 trash2-fill,UI & Keyboard,done
 trash3,UI & Keyboard,done
 trash3-fill,UI & Keyboard,done
-tree,Real world,to do
-tree-fill,Real world,to do
+tree,Real world,done
+tree-fill,Real world,done
 triangle,Shapes,done
 triangle-fill,Shapes,done
 triangle-half,Shapes,done
-trophy,Real world,to do
-trophy-fill,Real world,to do
-tropical-storm,Weather,to do
-truck,Commerce,to do
-truck-flatbed,Commerce,to do
-truck-front,Transportation,to do
-truck-front-fill,Transportation,to do
-tsunami,Weather,to do
-tv,Devices,to do
-tv-fill,Devices,to do
+trophy,Real world,done
+trophy-fill,Real world,done
+tropical-storm,Weather,done
+truck,Commerce,done
+truck-flatbed,Commerce,done
+truck-front,Transportation,done
+truck-front-fill,Transportation,done
+tsunami,Weather,done
+tv,Devices,done
+tv-fill,Devices,done
 type,Typography,done
 type-bold,Typography,done
 type-h1,Typography,done
@@ -1907,43 +1907,43 @@ ui-checks,UI & Keyboard,done
 ui-checks-grid,UI & Keyboard,done
 ui-radios,UI & Keyboard,done
 ui-radios-grid,UI & Keyboard,done
-umbrella,Weather,to do
-umbrella-fill,Weather,to do
+umbrella,Weather,done
+umbrella-fill,Weather,done
 unindent,UI & Keyboard,done
 union,Graphics,done
 universal-access,UI & Keyboard,done
 universal-access-circle,UI & Keyboard,done
 unlock,Security,done
 unlock-fill,Security,done
-unlock2,Security,to do
-unlock2-fill,Security,to do
-upc,Commerce,to do
-upc-scan,Commerce,to do
+unlock2,Security,done
+unlock2-fill,Security,done
+upc,Commerce,done
+upc-scan,Commerce,done
 upload,Files & Folders,done
-usb,Devices,to do
-usb-c,Devices,to do
-usb-c-fill,Devices,to do
-usb-drive,Devices,to do
-usb-drive-fill,Devices,to do
-usb-fill,Devices,to do
-usb-micro,Devices,to do
-usb-micro-fill,Devices,to do
-usb-mini,Devices,to do
-usb-mini-fill,Devices,to do
-usb-plug,Devices,to do
-usb-plug-fill,Devices,to do
-usb-symbol,Devices,to do
-valentine,Emoji,to do
-valentine2,Emoji,to do
+usb,Devices,done
+usb-c,Devices,done
+usb-c-fill,Devices,done
+usb-drive,Devices,done
+usb-drive-fill,Devices,done
+usb-fill,Devices,done
+usb-micro,Devices,done
+usb-micro-fill,Devices,done
+usb-mini,Devices,done
+usb-mini-fill,Devices,done
+usb-plug,Devices,done
+usb-plug-fill,Devices,done
+usb-symbol,Devices,done
+valentine,Emoji,done
+valentine2,Emoji,done
 vector-pen,Graphics,done
 view-list,UI & Keyboard,done
 view-stacked,UI & Keyboard,done
 vignette,Graphics,done
 vinyl,Media,done
 vinyl-fill,Media,done
-virus,Medical,to do
-virus2,Medical,to do
-voicemail,Communications,to do
+virus,Medical,done
+virus2,Medical,done
+voicemail,Communications,done
 volume-down,Media,done
 volume-down-fill,Media,done
 volume-mute,Media,done
@@ -1953,18 +1953,18 @@ volume-off-fill,Media,done
 volume-up,Media,done
 volume-up-fill,Media,done
 vr,Typography,done
-wallet,Commerce,to do
-wallet-fill,Commerce,to do
-wallet2,Commerce,to do
-watch,Devices,to do
-water,Weather,to do
-webcam,Devices,to do
-webcam-fill,Devices,to do
-wifi,Communications,to do
-wifi-1,Communications,to do
-wifi-2,Communications,to do
-wifi-off,Communications,to do
-wind,Weather,to do
+wallet,Commerce,done
+wallet-fill,Commerce,done
+wallet2,Commerce,done
+watch,Devices,done
+water,Weather,done
+webcam,Devices,done
+webcam-fill,Devices,done
+wifi,Communications,done
+wifi-1,Communications,done
+wifi-2,Communications,done
+wifi-off,Communications,done
+wind,Weather,done
 window,Layout,done
 window-dash,Apps,done
 window-desktop,Apps,done
@@ -1976,9 +1976,9 @@ window-split,Apps,done
 window-stack,Apps,done
 window-x,Apps,done
 wrench,Tools,done
-wrench-adjustable,Tools,to do
-wrench-adjustable-circle,Tools,to do
-wrench-adjustable-circle-fill,Tools,to do
+wrench-adjustable,Tools,done
+wrench-adjustable-circle,Tools,done
+wrench-adjustable-circle-fill,Tools,done
 x,Alerts & Status,done
 x-circle,Alerts & Status,done
 x-circle-fill,Alerts & Status,done
@@ -1989,6 +1989,6 @@ x-octagon,Alerts & Status,done
 x-octagon-fill,Alerts & Status,done
 x-square,Alerts & Status,done
 x-square-fill,Alerts & Status,done
-yin-yang,Real world,to do
+yin-yang,Real world,done
 zoom-in,Graphics,done
 zoom-out,Graphics,done

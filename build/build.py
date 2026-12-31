@@ -1,6 +1,6 @@
 """Builds the icon pack. Usage: python3 build.py <folder with Bootstrap's svg icons> <output folder>"""
-import re,sys,os,io,struct,subprocess,shutil
-from concurrent.futures import ThreadPoolExecutor
+import math,re,sys,os,io,struct,subprocess,shutil
+from concurrent.futures import ProcessPoolExecutor
 from svgelements import Path
 from PIL import Image
 import colour
@@ -21,10 +21,10 @@ THICK={'arrow-counterclockwise':1,'arrow-clockwise':1,'plus-lg':1.3,'dash-lg':1.
 def lines(n):      # extra thickness for later icons made only of open lines, 0 when the icon encloses an area
     def ink(paths):
         t='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">'+''.join(f'<path d="{d}"{r}/>' for d,r in paths)+'</svg>'
-        im=Image.open(io.BytesIO(subprocess.run(['rsvg-convert','-w','64','-h','64'],input=t.encode(),capture_output=True,check=True).stdout)).convert('RGBA').getchannel('A'); return sum(im.getdata())/255/16
+        im=Image.open(io.BytesIO(subprocess.run(['rsvg-convert','-w','64','-h','64'],input=t.encode(),capture_output=True,check=True).stdout)).convert('RGBA').getchannel('A'); return sum(i*v for i,v in enumerate(im.histogram()))/255/16
     ps=load(n); a=ink(ps); sil=ink([(d,'') for d in subs(ps)])
     if a<.86*sil: return 0
-    per=sum(sum(abs(complex(p.point((i+1)/12))-complex(p.point(i/12))) for i in range(12)) for d,_ in ps for p in Path(d).as_subpaths() for p in [Path(p)])
+    per=sum(sum(math.dist(p.point((i+1)/12),p.point(i/12)) for i in range(12)) for d,_ in ps for p in Path(d).as_subpaths() for p in [Path(p)])
     return 0 if 2*a/per>1.9 else .9 if per<48 else .45 if per<95 else .2
 THICK.update({q:.12 for q in ['border','body-text','list-columns','list-columns-reverse','blockquote-left','blockquote-right','grip-horizontal','grip-vertical']+['border-'+x for x in 'bottom center inner left middle right top'.split()]})
 def load(n):
@@ -50,12 +50,13 @@ BODY.update({n:'folder-fill' for n in('folder-check','folder-minus','folder-x')}
 PAGE='M4 0h5.500L14 4.500V11H2V2a2 2 0 0 1 2-2z'; COVER='M3 .5h10a1.500 1.500 0 0 1 1.500 1.500v12a1.500 1.500 0 0 1-1.500 1.500H3A1.500 1.500 0 0 1 1.500 14V2A1.500 1.500 0 0 1 3 .5z'
 def twin(n):       # Bootstrap's filled version, under either way of naming it
     if os.path.exists(f'{SRC}/{n}-fill.svg'): return n+'-fill'
+    if '-fill-' in n: return n
     a,_,b=n.partition('-')
     return f'{a}-fill-{b}' if b and os.path.exists(f'{SRC}/{a}-fill-{b}.svg') else None
 def body(n,ps):
     if n.startswith('filetype-'): return [PAGE]
     if n.startswith('journal') and n!='journals': return [COVER]
-    t=twin(n); return subs(load(BODY[n]) if n in BODY else load(t) if t and t!=n+'-fill' else ps)
+    t=twin(n); return subs(load(BODY[n]) if n in BODY else load(t) if t and t not in(n,n+'-fill') else ps)
 def zoom(n,b):
     z=ZOOM.get(n.removesuffix('-fill')); return f'<g transform="translate({8-8*z:g} {8-8*z:g}) scale({z})">{b}</g>' if z else b
 def letters(n,fill):      # the lettering of a file type icon without the page outline
@@ -127,9 +128,9 @@ def ico(pngs,path):
     open(path,'wb').write(h+b)
 def one(a):
     st,(n,c)=a; ps=[]
-    open(f'{OUT}/{st}/svg/{n}.svg','w').write(MAKE[st](n,c,999))
+    big=MAKE[st](n,c,999); small=big if QUICK else MAKE[st](n,c,16); open(f'{OUT}/{st}/svg/{n}.svg','w').write(big)      # 16 px gets a simpler drawing
     for px in () if QUICK else SIZES:
-        p=f'{OUT}/{st}/png/{px}/{n}.png'; subprocess.run(['rsvg-convert','-w',str(px),'-h',str(px),'-o',p],input=MAKE[st](n,c,px).encode(),check=True); ps.append((px,p))
+        p=f'{OUT}/{st}/png/{px}/{n}.png'; subprocess.run(['rsvg-convert','-w',str(px),'-h',str(px),'-o',p],input=(small if px<=16 else big).encode(),check=True); ps.append((px,p))
     if ps: ico(ps,f'{OUT}/{st}/ico/{n}.ico')
     if os.path.exists(f'{SRC}/{n}-fill.svg'):       # Bootstrap's filled twin
         if st in('black','white','black-white'): one((st,(n+'-fill',c)))
@@ -139,5 +140,5 @@ if __name__=='__main__':
     for st in STYLES:
         shutil.rmtree(f'{OUT}/{st}',ignore_errors=True)
         for s in ['svg','ico']+[f'png/{x}' for x in SIZES]: os.makedirs(f'{OUT}/{st}/{s}')
-    with ThreadPoolExecutor(8) as ex: list(ex.map(one,[(s,i) for s in STYLES for i in ICONS]))
+    with ProcessPoolExecutor() as ex: list(ex.map(one,[(s,i) for s in STYLES for i in ICONS],chunksize=8))
     print(len(ICONS),'icons x',len(STYLES))
