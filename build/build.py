@@ -4,7 +4,10 @@ from concurrent.futures import ThreadPoolExecutor
 from svgelements import Path
 from PIL import Image
 import colour
+from icons import ICONS
 SRC,OUT=sys.argv[1],sys.argv[2]
+colour.SRC=SRC
+QUICK='--svg' in sys.argv      # only the SVG files
 SIZES=(16,24,32,48,64,128,256)
 STYLES=('glossy','tinted-light','tinted-dark','colour','black','white','black-white')
 #  glossy light/mid/dark/edge, tinted top/bottom
@@ -13,23 +16,25 @@ PAL=dict(blue=('#93c6ea','#4f95cb','#3579b3','#2a6194','#4a90c6','#3579b3'),gree
  yellow=('#ffe684','#fdc62d','#eb9f0c','#b97a08','#c58600','#b07200'))
 DARK=dict(blue=('#97cbf2','#62a8dc'),green=('#a8e052','#78c324'),red=('#ff9075','#f7684a'),orange=('#ffb95c','#f99626'),yellow=('#ffdc70','#efb92f'))
 ZOOM={'play':1.4,'pause':1.4,'stop':1.4,'skip-end':1.4}   # small in Bootstrap, enlarged here
-ORDER='''file-earmark:blue file-earmark-plus:blue file-earmark-code:blue file-earmark-text:blue folder:yellow folder2-open:yellow folder-plus:yellow floppy:blue files:blue clipboard:blue scissors:blue trash3:blue
-arrow-counterclockwise:orange arrow-clockwise:green search:blue pencil:orange play:green pause:orange stop:red skip-end:blue bug:red record-circle:red terminal:blue lightbulb:yellow
-gear:blue wrench:orange sliders:blue palette:orange box-seam:orange puzzle:green diagram-3:blue database:blue check-circle:green x-circle:red exclamation-triangle:orange info-circle:blue
-question-circle:blue plus-lg:green dash-lg:red x-lg:red window:blue layout-sidebar:blue ui-checks:blue toggle-on:green input-cursor-text:blue table:blue image:blue cursor:blue
-ui-radios:blue textarea-t:blue menu-button-wide:blue segmented-nav:blue card-text:blue card-list:blue card-image:blue calendar3:red clock:blue hourglass-split:orange layout-split:blue grid-3x3:blue toggles:green window-stack:blue
-list-ul:blue list-ol:blue text-left:blue text-center:blue text-right:blue type-bold:blue type-italic:blue type-underline:blue fonts:blue link-45deg:blue arrow-left:blue arrow-right:blue arrow-up:blue arrow-down:blue arrows-move:blue arrows-fullscreen:blue
-zoom-in:green zoom-out:red eye:blue eye-slash:red lock:yellow unlock:yellow key:yellow person:blue house:blue star:orange heart:red download:green upload:orange printer:blue code-slash:blue braces:blue file-earmark-image:blue file-earmark-zip:blue bookmark:red book:blue bar-chart:orange tag:blue'''.split()
-ICONS=[x.split(':') for x in ORDER]
 THICK={'arrow-counterclockwise':1,'arrow-clockwise':1,'plus-lg':1.3,'dash-lg':1.3,'x-lg':1.3,'sliders':.5,'ui-checks':.05,'input-cursor-text':.15,'scissors':.45,'ui-radios':.05,'textarea-t':.15,'toggles':.05,'list-ul':.5,'list-ol':.3,'text-left':.8,'text-center':.8,'text-right':.8,
  'type-bold':.3,'type-italic':.4,'type-underline':.3,'fonts':.1,'link-45deg':.45,'arrow-left':1,'arrow-right':1,'arrow-up':1,'arrow-down':1,'arrows-move':.5,'arrows-fullscreen':.5,'download':.6,'upload':.6,'code-slash':.6,'braces':.5}
+def lines(n):      # extra thickness for later icons made only of open lines, 0 when the icon encloses an area
+    def ink(paths):
+        t='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">'+''.join(f'<path d="{d}"{r}/>' for d,r in paths)+'</svg>'
+        im=Image.open(io.BytesIO(subprocess.run(['rsvg-convert','-w','64','-h','64'],input=t.encode(),capture_output=True,check=True).stdout)).convert('RGBA').getchannel('A'); return sum(im.getdata())/255/16
+    ps=load(n); a=ink(ps); sil=ink([(d,'') for d in subs(ps)])
+    if a<.86*sil: return 0
+    per=sum(sum(abs(complex(p.point((i+1)/12))-complex(p.point(i/12))) for i in range(12)) for d,_ in ps for p in Path(d).as_subpaths() for p in [Path(p)])
+    return 0 if 2*a/per>1.9 else .9 if per<48 else .45 if per<95 else .2
+THICK.update({q:.12 for q in ['border','body-text','list-columns','list-columns-reverse','blockquote-left','blockquote-right','grip-horizontal','grip-vertical']+['border-'+x for x in 'bottom center inner left middle right top'.split()]})
 def load(n):
     t=open(f'{SRC}/{n}.svg').read(); o=[]
     for m in re.finditer(r'<(path|circle|rect)\b([^>]*)>',t):
         a=dict(re.findall(r'([\w-]+)="([^"]*)"',m[2]))
         if m[1]=='path': d=a['d']
         elif m[1]=='circle': x,y,r=(float(a[q]) for q in('cx','cy','r')); d=f'M{x-r} {y}a{r} {r} 0 1 0 {2*r} 0a{r} {r} 0 1 0 {-2*r} 0z'
-        else: raise SystemExit('rect in '+n)
+        else:
+            x,y,w,h=(float(a.get(q,0)) for q in('x','y','width','height')); r=float(a.get('rx') or 0); d=f'M{x+r} {y}h{w-2*r}a{r} {r} 0 0 1 {r} {r}v{h-2*r}a{r} {r} 0 0 1 {-r} {r}h{2*r-w}a{r} {r} 0 0 1 {-r} {-r}v{2*r-h}a{r} {r} 0 0 1 {r} {-r}z'
         o.append((d,' fill-rule="evenodd"' if a.get('fill-rule') else ''))
     return o
 def lin(i,*c):
@@ -41,16 +46,35 @@ def svg(defs,body,vb,uid):
     return s.replace('ID',uid+'-')
 LINED={'calendar3','book'}   # the filled twin loses too much detail
 BODY={'clipboard':'clipboard-fill','folder-plus':'folder-fill'}   # open outlines that borrow a solid body
-def body(n,ps): return subs(load(BODY[n]) if n in BODY else ps)
+BODY.update({n:'folder-fill' for n in('folder-check','folder-minus','folder-x')})
+PAGE='M4 0h5.500L14 4.500V11H2V2a2 2 0 0 1 2-2z'; COVER='M3 .5h10a1.500 1.500 0 0 1 1.500 1.500v12a1.500 1.500 0 0 1-1.500 1.500H3A1.500 1.500 0 0 1 1.500 14V2A1.500 1.500 0 0 1 3 .5z'
+def twin(n):       # Bootstrap's filled version, under either way of naming it
+    if os.path.exists(f'{SRC}/{n}-fill.svg'): return n+'-fill'
+    a,_,b=n.partition('-')
+    return f'{a}-fill-{b}' if b and os.path.exists(f'{SRC}/{a}-fill-{b}.svg') else None
+def body(n,ps):
+    if n.startswith('filetype-'): return [PAGE]
+    if n.startswith('journal') and n!='journals': return [COVER]
+    t=twin(n); return subs(load(BODY[n]) if n in BODY else load(t) if t and t!=n+'-fill' else ps)
 def zoom(n,b):
     z=ZOOM.get(n.removesuffix('-fill')); return f'<g transform="translate({8-8*z:g} {8-8*z:g}) scale({z})">{b}</g>' if z else b
+def letters(n,fill):      # the lettering of a file type icon without the page outline
+    o=''
+    for d,r in load(n):
+        P=[q for q in Path(d).as_subpaths()]; q=[Path(x) for x in P]; q=[x for x in q if x.bbox()[3]-x.bbox()[1]<9]; j=' '.join(x.d(relative=False) for x in q)
+        if j: o+=f'<path d="{j}"{r} fill="{fill}" stroke="{fill}" stroke-width=".150"/>'
+    return o
 def glossy(n,c,px):
     L,M,D,E,_,_=PAL[c]; df=lin('IDg',L,M,D); small=px<=16
-    if n.endswith('-plus') and not os.path.exists(f'{SRC}/{n}-fill.svg'):   # solid base with a green plus badge
-        base=glossy(n[:-5],c,px).split('<defs>')[1].split('</svg>')[0]; dd,bb=base.split('</defs>'); G=PAL['green']
-        return svg(dd+lin('IDp',G[0],G[1],G[2]),bb+f'<circle cx="12.2" cy="12" r="3.5" fill="url(#IDp)" stroke="{G[3]}" stroke-width="{0 if small else .4}"/><path d="M12.2 10.1v3.8M10.3 12h3.8" stroke="#fff" stroke-width="1.1" stroke-linecap="round"/>',16,f'g-{n}')
-    has=os.path.exists(f'{SRC}/{n}-fill.svg') and n not in LINED
-    if n in THICK:
+    if n.startswith('filetype-'):   # solid page above, plain letters below
+        return svg(df,f'<path d="{PAGE}" fill="url(#IDg)"'+('' if small else f' stroke="{E}" stroke-width=".5"')+'/><path d="M9.500 0v3A1.500 1.500 0 0 0 11 4.500h3z" fill="#fff" fill-opacity=".6"/>'+letters(n,E),16,f'g-{n}')
+    BG={'folder-plus':('green','M12.2 10.1v3.8M10.3 12h3.8'),'folder-check':('green','M10.500 12.100l1.200 1.300 2.200-2.500'),'folder-minus':('orange','M10.300 12h3.800'),'folder-x':('red','M10.900 10.700l2.600 2.600M13.500 10.700l-2.600 2.600')}
+    if n in BG:   # solid base with a badge
+        base=glossy('folder',c,px).split('<defs>')[1].split('</svg>')[0]; dd,bb=base.split('</defs>'); G=PAL[BG[n][0]]
+        return svg(dd+lin('IDp',G[0],G[1],G[2]),bb+f'<circle cx="12.2" cy="12" r="3.5" fill="url(#IDp)" stroke="{G[3]}" stroke-width="{0 if small else .4}"/><path d="{BG[n][1]}" fill="none" stroke="#fff" stroke-width="1.1" stroke-linecap="round"/>',16,f'g-{n}')
+    has=twin(n) if n not in LINED else None
+    if n not in THICK and n in colour.COL and not has: THICK[n]=lines(n)
+    if THICK.get(n):
         ps=load(n); w=THICK[n]; at='stroke-linejoin="round" stroke-linecap="round"'
         b='' if small else ''.join(f'<path d="{d}" fill="{E}" stroke="{E}" stroke-width="{w+.55}" {at}/>' for d,_ in ps)
         b+=''.join(f'<path d="{d}" fill="url(#IDg)" stroke="url(#IDg)" stroke-width="{w}" {at}/>' for d,_ in ps)
@@ -59,7 +83,7 @@ def glossy(n,c,px):
     if not has and n!='toggle-on':
         ps=load(n); df+=lin('IDe',M if small else D,E)
         return svg(df,''.join(f'<path d="{d}" fill="url(#IDg)"/>' for d in subs(ps))+''.join(f'<path d="{d}"{r} fill="url(#IDe)"/>' for d,r in ps),16,f'g-{n}')
-    ps=load(n+'-fill' if has else n); b=''.join(f'<path d="{d}"{r} fill="url(#IDg)"/>' for d,r in ps)
+    ps=load(has or n); b=''.join(f'<path d="{d}"{r} fill="url(#IDg)"/>' for d,r in ps)
     if not small:
         for i,(d,r) in enumerate(ps):
             df+=f'<clipPath id="IDc{i}"><path d="{d}"{r.replace("fill","clip")}/></clipPath>'
@@ -68,8 +92,18 @@ def glossy(n,c,px):
 def tinted(n,c,px,dark=False):
     L,M,D,E,a,z=PAL[c]; a,z=DARK[c] if dark else (a,z); ps=load(n); df=lin('IDl',a,z)+lin('IDb',L,M)
     return svg(df,zoom(n,f'<g opacity="{.38 if dark else .34}" fill="url(#IDb)">'+''.join(f'<path d="{d}"/>' for d in body(n,ps))+'</g>'+''.join(f'<path d="{d}"{r} fill="url(#IDl)"/>' for d,r in ps)),16,f't-{n}')
+FIT={}
+def fit(n):        # later drawings that run past the edge are scaled down to fit
+    if n not in colour.COL: return None
+    if n not in FIT:
+        k=colour.draw(n,999); t=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 48 48"><defs>{k.d}</defs>{k.o}</svg>'
+        im=Image.open(io.BytesIO(subprocess.run(['rsvg-convert','-w','192','-h','192'],input=t.encode(),capture_output=True,check=True).stdout)).convert('RGBA').getchannel('A').point(lambda v:255*(v>40))
+        x0,y0,x1,y1=(v/4-8 for v in im.getbbox()); z=min(1,31.4/max(x1-x0,y1-y0)); a,b=x0*z,x1*z; e,f=y0*z,y1*z
+        dx=.3-a if a<.3 else min(0,31.7-b); dy=.3-e if e<.3 else min(0,31.7-f); dx,dy=((32-a-b)/2 if z<1 and x1-x0>y1-y0 else dx),((32-e-f)/2 if z<1 and y1-y0>=x1-x0 else dy)
+        FIT[n]=None if z==1 and abs(dx)<.05 and abs(dy)<.05 else f'translate({dx:.2f} {dy:.2f}) scale({z:.3f})'
+    return FIT[n]
 def full(n,c,px):
-    k=colour.draw(n,px); return svg(k.d,k.o,32,f'c-{n}')
+    k=colour.draw(n,px); t=fit(n); return svg(k.d,f'<g transform="{t}">{k.o}</g>' if t else k.o,32,f'c-{n}')
 def flat(col):
     return lambda n,c,px: svg('',zoom(n,''.join(f'<path d="{d}"{r} fill="{col}"/>' for d,r in load(n))),16,'m-'+n)
 def twotone(n,c,px):   # black lines on a white body, with a white rim so it also shows on dark
@@ -94,13 +128,13 @@ def ico(pngs,path):
 def one(a):
     st,(n,c)=a; ps=[]
     open(f'{OUT}/{st}/svg/{n}.svg','w').write(MAKE[st](n,c,999))
-    for px in SIZES:
+    for px in () if QUICK else SIZES:
         p=f'{OUT}/{st}/png/{px}/{n}.png'; subprocess.run(['rsvg-convert','-w',str(px),'-h',str(px),'-o',p],input=MAKE[st](n,c,px).encode(),check=True); ps.append((px,p))
-    ico(ps,f'{OUT}/{st}/ico/{n}.ico')
+    if ps: ico(ps,f'{OUT}/{st}/ico/{n}.ico')
     if os.path.exists(f'{SRC}/{n}-fill.svg'):       # Bootstrap's filled twin
         if st in('black','white','black-white'): one((st,(n+'-fill',c)))
         else:                                        # same picture once shaded, saved under both names
-            for p in ['svg/{}.svg','ico/{}.ico']+[f'png/{x}/{{}}.png' for x in SIZES]: shutil.copy(f'{OUT}/{st}/'+p.format(n),f'{OUT}/{st}/'+p.format(n+'-fill'))
+            for p in ['svg/{}.svg']+([] if QUICK else ['ico/{}.ico']+[f'png/{x}/{{}}.png' for x in SIZES]): shutil.copy(f'{OUT}/{st}/'+p.format(n),f'{OUT}/{st}/'+p.format(n+'-fill'))
 if __name__=='__main__':
     for st in STYLES:
         shutil.rmtree(f'{OUT}/{st}',ignore_errors=True)

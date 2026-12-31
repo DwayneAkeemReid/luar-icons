@@ -30,9 +30,12 @@ def win(k):
     k.r(2.5,4.5,27,23,2.2,WH,B); k.p('M2.5 10.5V6.7a2.2 2.2 0 0 1 2.2-2.2h22.6a2.2 2.2 0 0 1 2.2 2.2v3.8z',BL,B); k.h('M4.8 5.7h22.4')
 def folder(k):
     k.p('M3 8a2 2 0 0 1 2-2h7a2 2 0 0 1 1.5.7L15.6 9H27a2 2 0 0 1 2 2v13H3z',('#f7c948','#d98e0a'),'#a86e06'); k.r(3,11.5,26,15.5,2,('#ffeb9c','#fbbd23'),EY); k.h('M4.8 12.6h22.4')
-D={}
-def I(n):
-    def w(f): D[n]=f; return f
+D={};COL={};SRC='package/icons'     # drawings, main colours for later batches, Bootstrap's svg folder
+def I(n,col=None):
+    def w(f):
+        D[n]=f
+        if col: COL[n]=col
+        return f
     return w
 @I('file-earmark')
 def _(k): doc(k)

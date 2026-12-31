@@ -1,9 +1,8 @@
 """Draws docs/preview.png from the finished PNG files. Usage: python3 preview.py <pack folder>"""
 import sys,os
 from playwright.sync_api import sync_playwright
-import re
-O=os.path.abspath(sys.argv[1]); src=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'build.py')).read()
-N=[x.split(':')[0] for x in re.search(r"ORDER='''(.*?)'''",src,re.S)[1].split()]
+O=os.path.abspath(sys.argv[1])
+from icons import NAMES as N
 im=lambda s,n,p,w:f'<img src="{O}/{s}/png/{p}/{n}.png" width={w} height={w}>'
 def grid(s,dk): return f'<div class="g {dk}">'+''.join(f'<div>{im(s,n,128,SZ(s))}</div>' for n in N)+'</div>'
 SZ=lambda s:34 if s=='black-white' else 48

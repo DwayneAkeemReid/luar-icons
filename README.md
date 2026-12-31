@@ -11,7 +11,7 @@
   <a href="PROGRESS.csv"><b>Progress</b></a>
 </p>
 
-Luar Icons is the icon set for the Luar IDE. It covers files, editing, running and debugging, form controls, text and navigation. There are 100 drawings so far, each in seven sets.
+Luar Icons is the icon set for the Luar IDE. It covers files, editing, running and debugging, form controls, text and navigation. There are 691 drawings so far, each in seven sets.
 
 ## Styles
 
@@ -39,7 +39,7 @@ File names match [Bootstrap Icons](https://icons.getbootstrap.com). Where Bootst
 
 ## Progress
 
-100 of 1,326 drawings are done. [PROGRESS.csv](PROGRESS.csv) lists every planned icon. Company logos are left out.
+691 of 1,326 drawings are done. [PROGRESS.csv](PROGRESS.csv) lists every planned icon. Company logos are left out.
 
 <details>
 <summary><b>Rebuild the icons</b></summary>
