@@ -4,7 +4,7 @@ import csv, gzip, hashlib, json, re, sys
 from datetime import date
 from pathlib import Path
 VERSION = sys.argv[1]; TOP = Path(sys.argv[2] if len(sys.argv) > 2 else "."); OUT = TOP / "pack"; OUT.mkdir(exist_ok=True)
-SETS = {"colour": "Colour", "glossy": "Glossy", "tinted-light": "Tinted, for light", "tinted-dark": "Tinted, for dark", "black-white": "Two-tone"}      # black and white are Bootstrap's shapes in one colour, which Luar draws in any colour by itself
+SETS = {"colour": "Full color", "glossy": "Glossy", "tinted-light": "Tinted, for light", "tinted-dark": "Tinted, for dark", "black-white": "Two-tone"}      # black and white are Bootstrap's shapes in one colour, which Luar draws in any colour by itself
 if not re.fullmatch(r"\d+\.\d+\.\d+", VERSION): sys.exit("The version looks like 1.0.0.")
 kinds = {r["icon"]: r["category"] for r in csv.DictReader(open(TOP / "PROGRESS.csv", encoding="utf-8")) if r["status"] == "done"}; sets = {}
 for name, title in SETS.items():
