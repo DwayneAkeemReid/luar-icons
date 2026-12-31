@@ -1,0 +1,66 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.png">
+    <img src="docs/banner-light.png" alt="Luar Icons" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="../../releases/latest"><b>Download</b></a> ·
+  <a href="docs/preview.png"><b>See every icon</b></a> ·
+  <a href="PROGRESS.csv"><b>Progress</b></a>
+</p>
+
+Luar Icons is the icon set for the Luar IDE. It covers files, editing, running and debugging, form controls, text and navigation. There are 100 drawings so far, each in seven sets.
+
+## Styles
+
+| Set | Sample | Use on |
+|---|---|---|
+| `colour` | <img src="docs/style-colour.png" width="400" alt="Colour samples"> | Light |
+| `glossy` | <img src="docs/style-glossy.png" width="400" alt="Glossy samples"> | Light or dark |
+| `tinted-light` | <img src="docs/style-tinted-light.png" width="400" alt="Tinted light samples"> | Light |
+| `tinted-dark` | <img src="docs/style-tinted-dark.png" width="400" alt="Tinted dark samples"> | Dark |
+| `black` | <img src="docs/style-black.png" width="400" alt="Black samples"> | Light |
+| `white` | <img src="docs/style-white.png" width="400" alt="White samples"> | Dark |
+| `black-white` | <img src="docs/style-black-white.png" width="400" alt="Two-tone samples"> | Any, at 24 px or larger |
+
+## Formats
+
+The [latest release](../../releases/latest) has one zip with every format. This repository holds the SVG files and the scripts that make the rest.
+
+| Format | Sizes |
+|---|---|
+| SVG | Scales to any size |
+| PNG | 16, 24, 32, 48, 64, 128 and 256 px |
+| ICO | All seven sizes in one file |
+
+File names match [Bootstrap Icons](https://icons.getbootstrap.com). Where Bootstrap has an outline and a filled version, such as `folder` and `folder-fill`, the shaded sets use one picture for both.
+
+## Progress
+
+100 of 1,326 drawings are done. [PROGRESS.csv](PROGRESS.csv) lists every planned icon. Company logos are left out.
+
+<details>
+<summary><b>Rebuild the icons</b></summary>
+
+<br>
+
+You need Python 3, Node.js, `rsvg-convert` and Google Chrome.
+
+```bash
+pip install svgelements pillow playwright
+npm pack bootstrap-icons@1.13.2
+tar xzf bootstrap-icons-1.13.2.tgz
+python3 build/build.py package/icons .
+python3 build/preview.py .
+python3 build/page_images.py .
+```
+
+</details>
+
+## Credits
+
+- Every set except `colour` uses shapes from Bootstrap Icons 1.13.2, under the [MIT licence](LICENSE-bootstrap-icons.txt). Keep that file with the icons when you share them.
+- The `colour` icons are new drawings.
+- The colouring was inspired by Blueberry Basic by Icojam, which is listed as public domain.
